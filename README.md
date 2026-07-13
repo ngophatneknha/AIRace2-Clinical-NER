@@ -43,9 +43,6 @@ ollama run qwen2.5:3b
 
 ### 1. Sinh Dữ liệu bổ sung (Synthetic Data)
 Để sinh thêm dữ liệu lâm sàng phục vụ huấn luyện:
-```bash
-python generate_synthetic_data.py
-```
 *Kết quả sẽ được lưu tại `data/synthetic_train.json`.*
 
 ### 2. Huấn luyện thích ứng LoRA (Fine-tuning)
