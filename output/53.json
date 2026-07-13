@@ -1,0 +1,144 @@
+[
+  {
+    "text": "bệnh tim mạch do xơ vữa động mạch",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      131,
+      164
+    ],
+    "candidates": [
+      "I25.1"
+    ]
+  },
+  {
+    "text": "blốc nhĩ thất",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      171,
+      184
+    ],
+    "candidates": [
+      "I48"
+    ]
+  },
+  {
+    "text": "bệnh thận mạn",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      233,
+      246
+    ],
+    "candidates": [
+      "N18"
+    ]
+  },
+  {
+    "text": "Suy giảm nhận thức",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      269,
+      287
+    ],
+    "candidates": [
+      "F06.7"
+    ]
+  },
+  {
+    "text": "thắt chặt ngực",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      460,
+      474
+    ]
+  },
+  {
+    "text": "Sau xương ức",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      726,
+      738
+    ]
+  },
+  {
+    "text": "nghiêm trọng",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      752,
+      764
+    ]
+  },
+  {
+    "text": "Các đợt trong vài tuần qua",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      817,
+      843
+    ]
+  },
+  {
+    "text": "Xảy ra",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      872,
+      878
+    ]
+  },
+  {
+    "text": "Tự khỏi",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      916,
+      923
+    ]
+  },
+  {
+    "text": "khó thở",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      952,
+      959
+    ]
+  },
+  {
+    "text": "Cơn đau thắt ngực không ổn định cần can thiệp mạch vành",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      1048,
+      1103
+    ],
+    "candidates": [
+      "I20.0"
+    ]
+  },
+  {
+    "text": "đau",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1052,
+      1055
+    ]
+  }
+]

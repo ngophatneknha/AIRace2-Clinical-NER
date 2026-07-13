@@ -1,0 +1,45 @@
+[
+  {
+    "text": "xơ gan do rượu",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      61,
+      75
+    ],
+    "candidates": [
+      "K70.0"
+    ]
+  },
+  {
+    "text": "hội chứng não gan",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      191,
+      208
+    ]
+  },
+  {
+    "text": "ý thức suy giảm",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      368,
+      383
+    ]
+  },
+  {
+    "text": "thể tự chăm sóc bản thân tại nhà",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [
+      "isNegated"
+    ],
+    "position": [
+      462,
+      494
+    ]
+  }
+]

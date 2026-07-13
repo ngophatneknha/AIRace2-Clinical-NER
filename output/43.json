@@ -1,0 +1,100 @@
+[
+  {
+    "text": "cắt cụt nhiều ngón chân phải",
+    "type": "THUỐC",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      62,
+      90
+    ],
+    "candidates": []
+  },
+  {
+    "text": "nhồi máu cơ tim",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      391,
+      406
+    ]
+  },
+  {
+    "text": "thực hiện siêu âm tim",
+    "type": "THUỐC",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      416,
+      437
+    ],
+    "candidates": [
+      "1043224"
+    ]
+  },
+  {
+    "text": "siêu âm tim",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      426,
+      437
+    ]
+  },
+  {
+    "text": "hẹp van động mạch chủ nghiêm trọng",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      447,
+      481
+    ],
+    "candidates": [
+      "I35.0"
+    ]
+  },
+  {
+    "text": "tim gắng sức dobutamine",
+    "type": "KẾT_QUẢ_XÉT_NGHIỆM",
+    "position": [
+      636,
+      659
+    ]
+  },
+  {
+    "text": "hẹp van động mạch chủ nghiêm trọng",
+    "type": "KẾT_QUẢ_XÉT_NGHIỆM",
+    "position": [
+      669,
+      703
+    ]
+  },
+  {
+    "text": "thông tim trái không ghi nhận hẹp gây hạn chế dòng chảy",
+    "type": "KẾT_QUẢ_XÉT_NGHIỆM",
+    "position": [
+      777,
+      832
+    ]
+  },
+  {
+    "text": "khó thở",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      977,
+      984
+    ]
+  },
+  {
+    "text": "LHC không ghi nhận hẹp gây hạn chế dòng chảy",
+    "type": "KẾT_QUẢ_XÉT_NGHIỆM",
+    "position": [
+      1464,
+      1508
+    ]
+  }
+]

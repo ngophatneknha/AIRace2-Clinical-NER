@@ -1,0 +1,25 @@
+[
+  {
+    "text": "bàn chân vẹo bẩm sinh",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      39,
+      60
+    ],
+    "candidates": [
+      "M21.5"
+    ]
+  },
+  {
+    "text": "bàn chân vẹo bẩm sinh",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      153,
+      174
+    ]
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "text": "xét nghiệm chức năng gan",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      190,
+      214
+    ]
+  },
+  {
+    "text": "bilirubin",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      218,
+      227
+    ]
+  },
+  {
+    "text": "tăng các",
+    "type": "KẾT_QUẢ_XÉT_NGHIỆM",
+    "position": [
+      826,
+      834
+    ]
+  }
+]

@@ -1,0 +1,226 @@
+[
+  {
+    "text": "Các bệnh mãn tính",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      30,
+      47
+    ],
+    "candidates": [
+      "D63"
+    ]
+  },
+  {
+    "text": "Ung thư vú di căn ER+/HER2−",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      49,
+      76
+    ],
+    "candidates": [
+      "N62"
+    ]
+  },
+  {
+    "text": "taxol",
+    "type": "THUỐC",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      105,
+      110
+    ],
+    "candidates": [
+      "583214"
+    ]
+  },
+  {
+    "text": "fulvestrant",
+    "type": "THUỐC",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      114,
+      125
+    ],
+    "candidates": [
+      "727762"
+    ]
+  },
+  {
+    "text": "đau bụng vùng hạ sườn phải",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      181,
+      207
+    ]
+  },
+  {
+    "text": "đau bụng hạ sườn phải",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      295,
+      316
+    ]
+  },
+  {
+    "text": "buồn nôn",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      318,
+      326
+    ]
+  },
+  {
+    "text": "nôn",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      323,
+      326
+    ]
+  },
+  {
+    "text": "đi ngoài phân lỏng",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      341,
+      359
+    ]
+  },
+  {
+    "text": "không nhầy máu",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      373,
+      387
+    ]
+  },
+  {
+    "text": "VAS 7/10",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      433,
+      441
+    ]
+  },
+  {
+    "text": "dịch dạ dày",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      610,
+      621
+    ]
+  },
+  {
+    "text": "Huyết áp",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      647,
+      655
+    ]
+  },
+  {
+    "text": "Mạch",
+    "type": "KẾT_QUẢ_XÉT_NGHIỆM",
+    "assert.Assertions": [],
+    "position": [
+      668,
+      672
+    ]
+  },
+  {
+    "text": "Nhiệt độ",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      681,
+      689
+    ]
+  },
+  {
+    "text": "Nhịp thở",
+    "type": "KẾT_QUẢ_XÉT_NGHIỆM",
+    "assert.Assertions": [],
+    "position": [
+      702,
+      710
+    ]
+  },
+  {
+    "text": "SPO2",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      720,
+      724
+    ]
+  },
+  {
+    "text": "compazine",
+    "type": "THUỐC",
+    "assert.Assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      764,
+      773
+    ],
+    "assertions": [],
+    "candidates": [
+      "991039"
+    ]
+  },
+  {
+    "text": "alevenhưng",
+    "type": "THUỐC",
+    "assert.Assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      777,
+      787
+    ],
+    "assertions": [],
+    "candidates": []
+  },
+  {
+    "text": "morphineoral",
+    "type": "THUỐC",
+    "assert.Assertions": [],
+    "position": [
+      812,
+      824
+    ],
+    "assertions": [],
+    "candidates": [
+      "895014"
+    ]
+  },
+  {
+    "text": "lorazepam",
+    "type": "THUỐC",
+    "assert.Assertions": [],
+    "position": [
+      829,
+      838
+    ],
+    "assertions": [],
+    "candidates": [
+      "197900"
+    ]
+  }
+]

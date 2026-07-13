@@ -1,0 +1,241 @@
+[
+  {
+    "text": "béo phì",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      48,
+      55
+    ],
+    "candidates": [
+      "E66"
+    ]
+  },
+  {
+    "text": "đái tháo đường",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      62,
+      76
+    ],
+    "candidates": [
+      "E12"
+    ]
+  },
+  {
+    "text": "suy tim",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      154,
+      161
+    ],
+    "candidates": [
+      "I50"
+    ]
+  },
+  {
+    "text": "Dị ứng furosemide",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      190,
+      207
+    ]
+  },
+  {
+    "text": "khó thở",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      256,
+      263
+    ]
+  },
+  {
+    "text": "căng cứng vai trái",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      495,
+      513
+    ]
+  },
+  {
+    "text": "ho có đờm trắng",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      582,
+      597
+    ]
+  },
+  {
+    "text": "ho",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      582,
+      584
+    ]
+  },
+  {
+    "text": "chủ quan sốt",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      604,
+      616
+    ]
+  },
+  {
+    "text": "phù chi dưới",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      623,
+      635
+    ]
+  },
+  {
+    "text": "bỏ lỡ",
+    "type": "THUỐC",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      972,
+      977
+    ],
+    "candidates": []
+  },
+  {
+    "text": "gọi EMS",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1045,
+      1052
+    ]
+  },
+  {
+    "text": "EMS phát hiện bệnh nhân thiếu oxy với độ bão hòa oxy là 86 khi thở khí trời",
+    "type": "KẾT_QUẢ_XÉT_NGHIỆM",
+    "position": [
+      1059,
+      1134
+    ]
+  },
+  {
+    "text": "oxy",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      1089,
+      1092
+    ]
+  },
+  {
+    "text": "EMS cho bệnh nhân thở oxy qua mask không hồi phục",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1141,
+      1190
+    ]
+  },
+  {
+    "text": "ngay trước khi nhập viện",
+    "type": "KẾT_QUẢ_XÉT_NGHIỆM",
+    "position": [
+      1253,
+      1277
+    ]
+  },
+  {
+    "text": "bumetanide 2mg iv",
+    "type": "THUỐC",
+    "assertions": [],
+    "position": [
+      1401,
+      1418
+    ],
+    "candidates": [
+      "197419"
+    ]
+  },
+  {
+    "text": "vancomycin 1 gram",
+    "type": "THUỐC",
+    "assertions": [],
+    "position": [
+      1434,
+      1451
+    ],
+    "candidates": [
+      "313570"
+    ]
+  },
+  {
+    "text": "levofloxacin 750mg iv",
+    "type": "THUỐC",
+    "assertions": [],
+    "position": [
+      1467,
+      1488
+    ],
+    "candidates": [
+      "311296"
+    ]
+  },
+  {
+    "text": "aspirin 325mg",
+    "type": "THUỐC",
+    "assertions": [],
+    "position": [
+      1504,
+      1517
+    ],
+    "candidates": [
+      "212033"
+    ]
+  },
+  {
+    "text": "albuterolipratropium nebulizer",
+    "type": "THUỐC",
+    "assertions": [],
+    "position": [
+      1533,
+      1563
+    ],
+    "candidates": []
+  },
+  {
+    "text": "methylprednisolone 125mg iv",
+    "type": "THUỐC",
+    "assertions": [],
+    "position": [
+      1579,
+      1606
+    ],
+    "candidates": [
+      "1743704"
+    ]
+  },
+  {
+    "text": "lợi tiểu 600cc",
+    "type": "THUỐC",
+    "assertions": [],
+    "position": [
+      1613,
+      1627
+    ],
+    "candidates": []
+  }
+]

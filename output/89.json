@@ -1,0 +1,62 @@
+[
+  {
+    "text": "octreotide",
+    "type": "THUỐC",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      206,
+      216
+    ],
+    "candidates": [
+      "2380611"
+    ]
+  },
+  {
+    "text": "flagyl",
+    "type": "THUỐC",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      223,
+      229
+    ],
+    "candidates": [
+      "2702348"
+    ]
+  },
+  {
+    "text": "nhiễm Clostridioides difficile",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [],
+    "position": [
+      665,
+      695
+    ],
+    "candidates": []
+  },
+  {
+    "text": "cố định ống dẫn bằng băng dính",
+    "type": "THUỐC",
+    "assertions": [],
+    "position": [
+      1054,
+      1084
+    ],
+    "candidates": []
+  },
+  {
+    "text": "PICC được chuyển sang LUE",
+    "type": "THUỐC",
+    "assertions": [],
+    "position": [
+      1412,
+      1437
+    ],
+    "candidates": [
+      "2667257"
+    ]
+  }
+]

@@ -1,0 +1,78 @@
+[
+  {
+    "text": "Nghẽn tắc",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      50,
+      59
+    ],
+    "candidates": [
+      "H68"
+    ]
+  },
+  {
+    "text": "hẹp động mạch cảnh",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      63,
+      81
+    ],
+    "candidates": [
+      "I65.8"
+    ]
+  },
+  {
+    "text": "Được theo dõi định kỳ bằng  siêu âm Doppler động mạch",
+    "type": "THUỐC",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      207,
+      260
+    ],
+    "candidates": [
+      "311056"
+    ]
+  },
+  {
+    "text": "tỷ số PSV/EDV >",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      367,
+      382
+    ]
+  },
+  {
+    "text": "PSV/EDV >",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      373,
+      382
+    ]
+  },
+  {
+    "text": "đánh giá đầy đủ nguy cơ",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      513,
+      536
+    ]
+  },
+  {
+    "text": "lợi ích điều trị",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      540,
+      556
+    ]
+  }
+]

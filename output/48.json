@@ -1,0 +1,183 @@
+[
+  {
+    "text": "bệnh lý rộng",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      62,
+      74
+    ],
+    "candidates": [
+      "P96.3"
+    ]
+  },
+  {
+    "text": "Yếu nửa người trái",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      123,
+      141
+    ]
+  },
+  {
+    "text": "chụp ct",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      328,
+      335
+    ]
+  },
+  {
+    "text": "ngất xỉu do phản ứng thần kinh mạch máu sau cơn ngất",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      386,
+      438
+    ]
+  },
+  {
+    "text": "tiểu tiện ra sàn",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [
+      "isFamily"
+    ],
+    "position": [
+      650,
+      666
+    ]
+  },
+  {
+    "text": "kéo lê chân trái",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [
+      "isFamily"
+    ],
+    "position": [
+      767,
+      783
+    ]
+  },
+  {
+    "text": "khó khăn khi ước lượng vị trí ngồi xuống ghế",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      827,
+      871
+    ]
+  },
+  {
+    "text": "tiểu tiện ra sàn",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [],
+    "position": [
+      1429,
+      1445
+    ],
+    "candidates": [
+      "R15"
+    ]
+  },
+  {
+    "text": "khó khăn khi ra khỏi ghế tựa",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1452,
+      1480
+    ]
+  },
+  {
+    "text": "Cánh tay trái lơ lửng",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1510,
+      1531
+    ]
+  },
+  {
+    "text": "khó khăn khi ăn",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1589,
+      1604
+    ]
+  },
+  {
+    "text": "bất thường ở bên phải đầu",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1620,
+      1645
+    ]
+  },
+  {
+    "text": "kéo khóa quần",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      2041,
+      2054
+    ]
+  },
+  {
+    "text": "chấn thương đầu gần đây",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [
+      "isNegated"
+    ],
+    "position": [
+      2291,
+      2314
+    ]
+  },
+  {
+    "text": "chấn thương đầu gần đây",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isNegated",
+      "isHistorical"
+    ],
+    "position": [
+      2291,
+      2314
+    ],
+    "candidates": []
+  },
+  {
+    "text": "ngã",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      2321,
+      2324
+    ]
+  },
+  {
+    "text": "Nhập viện vì ngất xỉu",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      2495,
+      2516
+    ]
+  },
+  {
+    "text": "khó khăn khi cài cúc áo",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [
+      "isFamily"
+    ],
+    "position": [
+      2569,
+      2592
+    ]
+  }
+]

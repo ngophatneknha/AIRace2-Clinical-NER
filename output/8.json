@@ -1,0 +1,76 @@
+[
+  {
+    "text": "nốt tuyến giáp thùy trái kích thước khoảng 1 cm",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      190,
+      237
+    ]
+  },
+  {
+    "text": "triệu chứng chèn ép vùng cổ như khó nuốt",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [
+      "isNegated"
+    ],
+    "position": [
+      536,
+      576
+    ]
+  },
+  {
+    "text": "khó thở",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      578,
+      585
+    ]
+  },
+  {
+    "text": "khàn tiếng",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      591,
+      601
+    ]
+  },
+  {
+    "text": "dịch chọc hút nốt tuyến giáp trái",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      773,
+      806
+    ]
+  },
+  {
+    "text": "kim nhỏ",
+    "type": "THUỐC",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      866,
+      873
+    ],
+    "candidates": [
+      "1360627"
+    ]
+  },
+  {
+    "text": "Nốt tuyến giáp thùy trái",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      916,
+      940
+    ],
+    "candidates": [
+      "E04.1"
+    ]
+  }
+]

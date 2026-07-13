@@ -1,0 +1,291 @@
+[
+  {
+    "text": "ho đái tháo đường",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      51,
+      68
+    ],
+    "candidates": [
+      "E12"
+    ]
+  },
+  {
+    "text": "ho",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      51,
+      53
+    ]
+  },
+  {
+    "text": "tăng huyết áp",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      75,
+      88
+    ],
+    "candidates": [
+      "I10"
+    ]
+  },
+  {
+    "text": "béo phì",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      95,
+      102
+    ],
+    "candidates": [
+      "E66"
+    ]
+  },
+  {
+    "text": "ngưng thở khi ngủ do tắc nghẽn",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      109,
+      139
+    ],
+    "candidates": [
+      "G47"
+    ]
+  },
+  {
+    "text": "tylenol",
+    "type": "THUỐC",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      176,
+      183
+    ],
+    "candidates": [
+      "430837"
+    ]
+  },
+  {
+    "text": "nghẹt ngực",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      416,
+      426
+    ]
+  },
+  {
+    "text": "khó thở nhẹ-vừa khó thở",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      433,
+      456
+    ]
+  },
+  {
+    "text": "mệt mỏi",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      476,
+      483
+    ]
+  },
+  {
+    "text": "sốt lên đến 101",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      504,
+      519
+    ]
+  },
+  {
+    "text": "đi tiểu nhiều lần vào ban đêm",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      576,
+      605
+    ]
+  },
+  {
+    "text": "không có đau buốt khi đi tiểu",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      607,
+      636
+    ]
+  },
+  {
+    "text": "khó thở khi gắng sức bao gồm cảm giác khó thở sau khi đi bộ vài khối",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      668,
+      736
+    ]
+  },
+  {
+    "text": "sốt lần cuối sốt là vào ngày",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      813,
+      841
+    ]
+  },
+  {
+    "text": "tiêu chảy đã tự khỏi vào buổi sáng hôm sau",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      848,
+      890
+    ]
+  },
+  {
+    "text": "Phủ nhận đau ngực",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      897,
+      914
+    ]
+  },
+  {
+    "text": "Phủ nhận buồn nôn/nôn",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      921,
+      942
+    ]
+  },
+  {
+    "text": "Phủ nhận đổ mồ hôi đêm",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      949,
+      971
+    ]
+  },
+  {
+    "text": "Phủ nhận khó thở khi nằm",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      978,
+      1002
+    ]
+  },
+  {
+    "text": "Phủ nhận khó thở khi nằm đột ngột",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1009,
+      1042
+    ]
+  },
+  {
+    "text": "Vợ có các triệu chứng tương tự",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1112,
+      1142
+    ]
+  },
+  {
+    "text": "mucinex d",
+    "type": "THUỐC",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      1254,
+      1263
+    ],
+    "candidates": [
+      "310621"
+    ]
+  },
+  {
+    "text": "khám bác sĩ chăm sóc chính (PCP) vào buổi sáng ngày",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1273,
+      1324
+    ]
+  },
+  {
+    "text": "spo2",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      1361,
+      1365
+    ]
+  },
+  {
+    "text": "90-92%",
+    "type": "KẾT_QUẢ_XÉT_NGHIỆM",
+    "position": [
+      1369,
+      1375
+    ]
+  },
+  {
+    "text": "spo2",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      1376,
+      1380
+    ]
+  },
+  {
+    "text": "chụp x-quang ngực",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      1688,
+      1705
+    ]
+  },
+  {
+    "text": "được cho là viêm phổi thùy dưới phải",
+    "type": "KẾT_QUẢ_XÉT_NGHIỆM",
+    "position": [
+      1706,
+      1742
+    ]
+  },
+  {
+    "text": "viêm",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [],
+    "position": [
+      1718,
+      1722
+    ],
+    "candidates": [
+      "H30"
+    ]
+  }
+]

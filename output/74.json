@@ -1,0 +1,292 @@
+[
+  {
+    "text": "cipro",
+    "type": "THUỐC",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      165,
+      170
+    ],
+    "candidates": [
+      "199370"
+    ]
+  },
+  {
+    "text": "bactrim",
+    "type": "THUỐC",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      177,
+      184
+    ],
+    "candidates": [
+      "142118"
+    ]
+  },
+  {
+    "text": "Kháng sinh cho nhiễm khuẩn đường tiết niệu",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      191,
+      233
+    ],
+    "candidates": [
+      "O23"
+    ]
+  },
+  {
+    "text": "đau bụng dưới",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      360,
+      373
+    ]
+  },
+  {
+    "text": "lan vào sườn trái",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [],
+    "position": [
+      498,
+      515
+    ],
+    "candidates": [
+      "M35"
+    ]
+  },
+  {
+    "text": "iv morphine and toradol",
+    "type": "THUỐC",
+    "assertions": [],
+    "position": [
+      645,
+      668
+    ],
+    "candidates": [
+      "1739761"
+    ]
+  },
+  {
+    "text": "ớn lạnh",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      720,
+      727
+    ]
+  },
+  {
+    "text": "khó chịu khi đại tiện",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      761,
+      782
+    ]
+  },
+  {
+    "text": "vị trí không xác định",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      924,
+      945
+    ],
+    "candidates": [
+      "O64.9"
+    ]
+  },
+  {
+    "text": "đau liên tục",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      1124,
+      1136
+    ],
+    "candidates": [
+      "R10"
+    ]
+  },
+  {
+    "text": "lan tỏa ra lưng",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      1138,
+      1153
+    ],
+    "candidates": [
+      "M40.3"
+    ]
+  },
+  {
+    "text": "Đồng ý ớn lạnh",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1180,
+      1194
+    ]
+  },
+  {
+    "text": "một số khó chịu khi đi tiểu",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      1198,
+      1225
+    ],
+    "candidates": [
+      "Q99"
+    ]
+  },
+  {
+    "text": "khó chịu khi đi tiểu",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1205,
+      1225
+    ]
+  },
+  {
+    "text": "đại tiện",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      1229,
+      1237
+    ],
+    "candidates": []
+  },
+  {
+    "text": "máu trong phân",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isNegated",
+      "isHistorical"
+    ],
+    "position": [
+      1253,
+      1267
+    ],
+    "candidates": []
+  },
+  {
+    "text": "đau đớn khi đi tiểu",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isNegated",
+      "isHistorical"
+    ],
+    "position": [
+      1284,
+      1303
+    ],
+    "candidates": [
+      "R30.0"
+    ]
+  },
+  {
+    "text": "đau ngực",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1372,
+      1380
+    ]
+  },
+  {
+    "text": "khó thở",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1382,
+      1389
+    ]
+  },
+  {
+    "text": "buồn nôn",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1396,
+      1404
+    ]
+  },
+  {
+    "text": "nôn mửa",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1406,
+      1413
+    ]
+  },
+  {
+    "text": "khí hư bất thường",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      1438,
+      1455
+    ],
+    "candidates": [
+      "N93"
+    ]
+  },
+  {
+    "text": "thay đổi cân nặng",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      1457,
+      1474
+    ],
+    "candidates": [
+      "X52"
+    ]
+  },
+  {
+    "text": "Lo ngại về áp xe",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [],
+    "position": [
+      1757,
+      1773
+    ],
+    "candidates": []
+  },
+  {
+    "text": "Đã tư vấn Ngoại khoa Tổng hợp",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1775,
+      1804
+    ]
+  }
+]

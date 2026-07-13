@@ -1,0 +1,35 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# IDEs and editors
+.idea/
+.vscode/
+.qodo/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Large datasets & Crawled Databases (RxNorm is too large for GitHub 100MB limit)
+RxNorm_Data/
+ICD10_Data/
+
+# Model weights
+lora_weights/
+
+# Archives and backups
+archive/
+temp_eval_diff.txt
+
+# OS metadata
+.DS_Store
+Thumbs.db

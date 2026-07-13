@@ -1,0 +1,268 @@
+[
+  {
+    "text": "Bệnh phổi kẽ do sử dụng corticoid liều cao kéo dài",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      44,
+      94
+    ],
+    "candidates": [
+      "J44"
+    ]
+  },
+  {
+    "text": "Thở oxy tại nhà",
+    "type": "THUỐC",
+    "assert assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      102,
+      117
+    ],
+    "assertions": [
+      "isHistorical"
+    ],
+    "candidates": [
+      "835547"
+    ]
+  },
+  {
+    "text": "Hội chứng kháng enzym tổng hợp protein",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      124,
+      162
+    ],
+    "candidates": [
+      "E77.0"
+    ]
+  },
+  {
+    "text": "béo phì",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      170,
+      177
+    ],
+    "candidates": [
+      "E66"
+    ]
+  },
+  {
+    "text": "Tăng huyết áp nguyên phát",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      184,
+      209
+    ],
+    "candidates": [
+      "I10"
+    ]
+  },
+  {
+    "text": "Sinh thiết nội mạc tử cung gần đây",
+    "type": "THUỐC",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      247,
+      281
+    ],
+    "candidates": []
+  },
+  {
+    "text": "Corticoid liều cao kéo dài",
+    "type": "THUỐC",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      317,
+      343
+    ],
+    "candidates": [
+      "1424910"
+    ]
+  },
+  {
+    "text": "bactrim",
+    "type": "THUỐC",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      382,
+      389
+    ],
+    "candidates": [
+      "142118"
+    ]
+  },
+  {
+    "text": "Suy giảm miễn dịch do sử dụng corticoid kéo dài",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      478,
+      525
+    ],
+    "candidates": []
+  },
+  {
+    "text": "tổn thương vùng âm hộ",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      584,
+      605
+    ]
+  },
+  {
+    "text": "mông bên phải",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      609,
+      622
+    ]
+  },
+  {
+    "text": "đau",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1150,
+      1153
+    ]
+  },
+  {
+    "text": "vị trí",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1168,
+      1174
+    ]
+  },
+  {
+    "text": "tổn thương dạng bóng nước ngày càng nặng",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1432,
+      1472
+    ]
+  },
+  {
+    "text": "Lan đến mông",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1479,
+      1491
+    ]
+  },
+  {
+    "text": "có dịch giống mủ có màu vàng  chảy ra từ tổn thương",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1507,
+      1558
+    ]
+  },
+  {
+    "text": "Mức độ nghiêm trọng",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1638,
+      1657
+    ]
+  },
+  {
+    "text": "Thời gian",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1680,
+      1689
+    ]
+  },
+  {
+    "text": "ban đỏ",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1763,
+      1769
+    ]
+  },
+  {
+    "text": "chảy mủ",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1771,
+      1778
+    ]
+  },
+  {
+    "text": "doxycycline",
+    "type": "THUỐC",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      1898,
+      1909
+    ],
+    "candidates": [
+      "597521"
+    ]
+  },
+  {
+    "text": "Viêm",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      1932,
+      1936
+    ],
+    "candidates": [
+      "H30"
+    ]
+  },
+  {
+    "text": "Viêm",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      2267,
+      2271
+    ],
+    "candidates": [
+      "H30"
+    ]
+  }
+]

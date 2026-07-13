@@ -1,0 +1,44 @@
+[
+  {
+    "text": "bệnh mạch máu",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      34,
+      47
+    ],
+    "candidates": [
+      "I67"
+    ]
+  },
+  {
+    "text": "aspirin 325mg hằng ngày",
+    "type": "THUỐC",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      75,
+      98
+    ],
+    "candidates": [
+      "212033"
+    ]
+  },
+  {
+    "text": "khối máu tụ dưới màng cứng bán cấp hai bên",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isNegated"
+    ],
+    "position": [
+      271,
+      313
+    ],
+    "candidates": [
+      "N83.7"
+    ]
+  }
+]

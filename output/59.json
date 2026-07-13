@@ -1,0 +1,109 @@
+[
+  {
+    "text": "đau",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      165,
+      168
+    ]
+  },
+  {
+    "text": "đau",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      263,
+      266
+    ]
+  },
+  {
+    "text": "não úng thuỷ khác từ thời kỳ sơ sinh",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      388,
+      424
+    ],
+    "candidates": [
+      "G91.9"
+    ]
+  },
+  {
+    "text": "mờ mắt ở cả hai mắt",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1237,
+      1256
+    ]
+  },
+  {
+    "text": "bên trái nặng hơn bên phải",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1258,
+      1284
+    ]
+  },
+  {
+    "text": "đau đầu gián đoạn",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1361,
+      1378
+    ]
+  },
+  {
+    "text": "cơn  đau đầu nhiều hơn",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1489,
+      1511
+    ]
+  },
+  {
+    "text": "phù gai thị",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      1782,
+      1793
+    ],
+    "candidates": [
+      "H35.1"
+    ]
+  },
+  {
+    "text": "Phù gai thị",
+    "type": "KẾT_QUẢ_XÉT_NGHIỆM",
+    "position": [
+      1872,
+      1883
+    ]
+  },
+  {
+    "text": "theo báo cáo của bác sĩ nhãn khoa",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1913,
+      1946
+    ]
+  },
+  {
+    "text": "chụp cắt lớp vi tính",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      2007,
+      2027
+    ]
+  }
+]

@@ -1,0 +1,379 @@
+[
+  {
+    "text": "bàng quang thần kinh",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      45,
+      65
+    ],
+    "candidates": [
+      "K59.2"
+    ]
+  },
+  {
+    "text": "liệt hai chi dưới",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      81,
+      98
+    ]
+  },
+  {
+    "text": "loét tì đè giai đoạn IV mãn tính",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      102,
+      134
+    ],
+    "candidates": [
+      "A71.1"
+    ]
+  },
+  {
+    "text": "đặt lưu sonde tiểu",
+    "type": "THUỐC",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      137,
+      155
+    ],
+    "candidates": []
+  },
+  {
+    "text": "nhiễm khuẩn đường tiết niệu tái phát",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      163,
+      199
+    ],
+    "candidates": [
+      "F33"
+    ]
+  },
+  {
+    "text": "nhiễm khuẩn đường tiết niệu",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      163,
+      190
+    ],
+    "candidates": [
+      "O23"
+    ]
+  },
+  {
+    "text": "vancozosyn",
+    "type": "THUỐC",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      236,
+      246
+    ],
+    "candidates": [
+      "313570"
+    ]
+  },
+  {
+    "text": "zosyn",
+    "type": "THUỐC",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      241,
+      246
+    ],
+    "candidates": [
+      "198231"
+    ]
+  },
+  {
+    "text": "bactrim",
+    "type": "THUỐC",
+    "assertions": [],
+    "position": [
+      321,
+      328
+    ],
+    "candidates": [
+      "142118"
+    ]
+  },
+  {
+    "text": "sốt cao",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      407,
+      414
+    ]
+  },
+  {
+    "text": "sốt",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      407,
+      410
+    ]
+  },
+  {
+    "text": "nhiễm trùng huyết",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [],
+    "position": [
+      497,
+      514
+    ],
+    "candidates": [
+      "A40"
+    ]
+  },
+  {
+    "text": "điều trị bằng kháng sinh  vancozosynbactrim",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [],
+    "position": [
+      515,
+      558
+    ],
+    "candidates": []
+  },
+  {
+    "text": "viêm tuỷ xương",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [],
+    "position": [
+      575,
+      589
+    ],
+    "candidates": [
+      "M86"
+    ]
+  },
+  {
+    "text": "viêm",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [],
+    "position": [
+      575,
+      579
+    ],
+    "candidates": [
+      "H30"
+    ]
+  },
+  {
+    "text": "viêm",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [],
+    "position": [
+      655,
+      659
+    ],
+    "candidates": [
+      "H30"
+    ]
+  },
+  {
+    "text": "Hạ huyết áp",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [],
+    "position": [
+      999,
+      1010
+    ],
+    "candidates": [
+      "I10"
+    ]
+  },
+  {
+    "text": "Mạch nhanh",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [],
+    "position": [
+      1011,
+      1021
+    ],
+    "candidates": [
+      "I47"
+    ]
+  },
+  {
+    "text": "Tim nhịp nhanh đều",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [],
+    "position": [
+      1023,
+      1041
+    ],
+    "candidates": [
+      "I47"
+    ]
+  },
+  {
+    "text": "nước tiểu có cặn",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [],
+    "position": [
+      1077,
+      1093
+    ],
+    "candidates": [
+      "R30.0"
+    ]
+  },
+  {
+    "text": "actate",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      1112,
+      1118
+    ]
+  },
+  {
+    "text": "1.1-->0.8",
+    "type": "KẾT_QUẢ_XÉT_NGHIỆM",
+    "position": [
+      1119,
+      1128
+    ]
+  },
+  {
+    "text": "âm tính",
+    "type": "KẾT_QUẢ_XÉT_NGHIỆM",
+    "position": [
+      1210,
+      1217
+    ]
+  },
+  {
+    "text": "chỉ số marker viêm của anh ấy đã có xu hướng tăng",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [],
+    "position": [
+      1219,
+      1268
+    ],
+    "candidates": [
+      "G61"
+    ]
+  },
+  {
+    "text": "MRI",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      1294,
+      1297
+    ]
+  },
+  {
+    "text": "không thấy tình trạng viêm xương tủy nặng hơn",
+    "type": "KẾT_QUẢ_XÉT_NGHIỆM",
+    "position": [
+      1300,
+      1345
+    ]
+  },
+  {
+    "text": "Xquang ngực",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      1348,
+      1359
+    ]
+  },
+  {
+    "text": "thẳng: không thấy thâm nhiễm",
+    "type": "KẾT_QUẢ_XÉT_NGHIỆM",
+    "position": [
+      1360,
+      1388
+    ]
+  },
+  {
+    "text": "đo cvp là 6",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [],
+    "position": [
+      1449,
+      1460
+    ],
+    "candidates": []
+  },
+  {
+    "text": "nhiễm trùng",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [],
+    "position": [
+      1472,
+      1483
+    ],
+    "candidates": [
+      "A39"
+    ]
+  },
+  {
+    "text": "viêm tủy xương mãn tính",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [],
+    "position": [
+      1511,
+      1534
+    ],
+    "candidates": [
+      "M86.3"
+    ]
+  },
+  {
+    "text": "Điều trị: \n- Truyền dịch : 4000 ml NS 0.9",
+    "type": "THUỐC",
+    "assertions": [],
+    "position": [
+      1537,
+      1578
+    ],
+    "candidates": [
+      "1658239"
+    ]
+  },
+  {
+    "text": "Kháng sinh Cefepim",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [],
+    "position": [
+      1583,
+      1601
+    ],
+    "candidates": []
+  },
+  {
+    "text": "Vancomycin truyền tĩnh mạch",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [],
+    "position": [
+      1605,
+      1632
+    ],
+    "candidates": [
+      "U83.0"
+    ]
+  }
+]

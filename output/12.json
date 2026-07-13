@@ -1,0 +1,160 @@
+[
+  {
+    "text": "U Sacoit tổn thương chủ yếu tại tim",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      48,
+      83
+    ],
+    "candidates": [
+      "I21"
+    ]
+  },
+  {
+    "text": "ho x1 ngày",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      133,
+      143
+    ]
+  },
+  {
+    "text": "ho",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      133,
+      135
+    ]
+  },
+  {
+    "text": "ho ra máu cỡ đồng xu x3 đêm qua",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      156,
+      187
+    ]
+  },
+  {
+    "text": "mệt mỏi",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      327,
+      334
+    ]
+  },
+  {
+    "text": "Đờm pha màu hồng",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      623,
+      639
+    ]
+  },
+  {
+    "text": "fever",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      646,
+      651
+    ]
+  },
+  {
+    "text": "trở thành sốt đến 38.8°C",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      653,
+      677
+    ]
+  },
+  {
+    "text": "Đau bụng  âm ỉ",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      685,
+      699
+    ]
+  },
+  {
+    "text": "levofloxacin",
+    "type": "THUỐC",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      876,
+      888
+    ],
+    "candidates": [
+      "199884"
+    ]
+  },
+  {
+    "text": "viêm phế quản do viêm phổi mắc phải cộng đồng ở bệnh nhân phức tạp",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      901,
+      967
+    ],
+    "candidates": []
+  },
+  {
+    "text": "viêm",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      901,
+      905
+    ],
+    "candidates": [
+      "H30"
+    ]
+  },
+  {
+    "text": "công thức máu",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      1035,
+      1048
+    ]
+  },
+  {
+    "text": "chụp x-quang ngực",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      1105,
+      1122
+    ]
+  },
+  {
+    "text": "không phát hiện viêm phổi",
+    "type": "KẾT_QUẢ_XÉT_NGHIỆM",
+    "position": [
+      1123,
+      1148
+    ]
+  },
+  {
+    "text": "phù phổi",
+    "type": "KẾT_QUẢ_XÉT_NGHIỆM",
+    "position": [
+      1154,
+      1162
+    ]
+  }
+]

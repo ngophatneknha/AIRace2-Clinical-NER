@@ -1,0 +1,238 @@
+[
+  {
+    "text": "nôn",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      78,
+      81
+    ]
+  },
+  {
+    "text": "Nôn ra máu",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      118,
+      128
+    ]
+  },
+  {
+    "text": "viêm dạ dày ruột do virus",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      144,
+      169
+    ],
+    "candidates": [
+      "A08.0"
+    ]
+  },
+  {
+    "text": "hội chứng ruột kích thích",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      226,
+      251
+    ],
+    "candidates": [
+      "K58"
+    ]
+  },
+  {
+    "text": "loét tá tràng",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      390,
+      403
+    ]
+  },
+  {
+    "text": "loét thực quản dưới 6 mm có điểm sắc tố",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      499,
+      538
+    ]
+  },
+  {
+    "text": "sạch đáy ở tá tràng",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      556,
+      575
+    ]
+  },
+  {
+    "text": "hồi tràng sớm",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      579,
+      592
+    ]
+  },
+  {
+    "text": "test hơi thở h. pylori",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      654,
+      676
+    ]
+  },
+  {
+    "text": "tiêu chảy",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      821,
+      830
+    ]
+  },
+  {
+    "text": "buồn nôn",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      937,
+      945
+    ]
+  },
+  {
+    "text": "dạ dày",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [],
+    "position": [
+      980,
+      986
+    ],
+    "candidates": [
+      "C16"
+    ]
+  },
+  {
+    "text": "loét",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [],
+    "position": [
+      1314,
+      1318
+    ],
+    "candidates": [
+      "K25"
+    ]
+  },
+  {
+    "text": "viêm",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [],
+    "position": [
+      1406,
+      1410
+    ],
+    "candidates": [
+      "H30"
+    ]
+  },
+  {
+    "text": "loét",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [],
+    "position": [
+      1590,
+      1594
+    ],
+    "candidates": [
+      "K25"
+    ]
+  },
+  {
+    "text": "yptosporidium",
+    "type": "KẾT_QUẢ_XÉT_NGHIỆM",
+    "position": [
+      1651,
+      1664
+    ]
+  },
+  {
+    "text": "loét",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      2287,
+      2291
+    ],
+    "candidates": [
+      "K25"
+    ]
+  },
+  {
+    "text": "loét",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      2982,
+      2986
+    ],
+    "candidates": [
+      "K25"
+    ]
+  },
+  {
+    "text": "Viêm thực quản độ C",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      3025,
+      3044
+    ],
+    "candidates": []
+  },
+  {
+    "text": "oét thực quản",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      3047,
+      3060
+    ]
+  },
+  {
+    "text": "6 mm có điểm sắc tố",
+    "type": "KẾT_QUẢ_XÉT_NGHIỆM",
+    "position": [
+      3066,
+      3085
+    ]
+  },
+  {
+    "text": "Viêm thực quản độ C ở thực quản dưới",
+    "type": "KẾT_QUẢ_XÉT_NGHIỆM",
+    "position": [
+      3180,
+      3216
+    ]
+  },
+  {
+    "text": "loét sạch đáy loét ở tá tràng kéo dài từ hành tá tràng đến hồi tràng sớm",
+    "type": "KẾT_QUẢ_XÉT_NGHIỆM",
+    "position": [
+      3275,
+      3347
+    ]
+  }
+]

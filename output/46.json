@@ -1,0 +1,103 @@
+[
+  {
+    "text": "tăng huyết áp",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      59,
+      72
+    ],
+    "candidates": [
+      "I10"
+    ]
+  },
+  {
+    "text": "khó khăn với hạ huyết áp",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      200,
+      224
+    ]
+  },
+  {
+    "text": "khó kiểm soát huyết áp đáng kể",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      247,
+      277
+    ]
+  },
+  {
+    "text": "đi khập khiễng cách quãng",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      284,
+      309
+    ]
+  },
+  {
+    "text": "chụp cắt lớp vi tính",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      343,
+      363
+    ]
+  },
+  {
+    "text": "tắc hẹp 80% động mạch thận trái L",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      393,
+      426
+    ],
+    "candidates": [
+      "Q27.1"
+    ]
+  },
+  {
+    "text": "tắc hẹp",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      393,
+      400
+    ]
+  },
+  {
+    "text": "80% động mạch thận trái L",
+    "type": "KẾT_QUẢ_XÉT_NGHIỆM",
+    "position": [
+      401,
+      426
+    ]
+  },
+  {
+    "text": "chụp mạch máu thận",
+    "type": "THUỐC",
+    "assertions": [],
+    "position": [
+      586,
+      604
+    ],
+    "candidates": [
+      "310132"
+    ]
+  },
+  {
+    "text": "stent",
+    "type": "THUỐC",
+    "assertions": [],
+    "position": [
+      611,
+      616
+    ],
+    "candidates": []
+  }
+]

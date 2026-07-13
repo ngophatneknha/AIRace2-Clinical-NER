@@ -1,0 +1,315 @@
+[
+  {
+    "text": "rung nhĩ",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      39,
+      47
+    ],
+    "candidates": [
+      "I48"
+    ]
+  },
+  {
+    "text": "tăng huyết áp",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      50,
+      63
+    ],
+    "candidates": [
+      "I10"
+    ]
+  },
+  {
+    "text": "suy tim",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      66,
+      73
+    ],
+    "candidates": [
+      "I50"
+    ]
+  },
+  {
+    "text": "béo phì",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      92,
+      99
+    ],
+    "candidates": [
+      "E66"
+    ]
+  },
+  {
+    "text": "Tăng khó thở",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      139,
+      151
+    ]
+  },
+  {
+    "text": "phù chi dưới",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      154,
+      166
+    ]
+  },
+  {
+    "text": "đau ngực",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      169,
+      177
+    ]
+  },
+  {
+    "text": "cơn ngất xỉu",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      288,
+      300
+    ]
+  },
+  {
+    "text": "mệt mỏi",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      501,
+      508
+    ]
+  },
+  {
+    "text": "weak",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      512,
+      516
+    ]
+  },
+  {
+    "text": "weak",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [],
+    "position": [
+      512,
+      516
+    ],
+    "candidates": []
+  },
+  {
+    "text": "ngủ quên",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      532,
+      540
+    ]
+  },
+  {
+    "text": "có thể ngất xỉu",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      546,
+      561
+    ]
+  },
+  {
+    "text": "giảm khả năng quan hệ tình dục với bạn tình",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      564,
+      607
+    ]
+  },
+  {
+    "text": "Đau buốt khi đi tiểu",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      610,
+      630
+    ]
+  },
+  {
+    "text": "chán ăn",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      633,
+      640
+    ]
+  },
+  {
+    "text": "nôn từng đợt sau khi ăn",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      643,
+      666
+    ]
+  },
+  {
+    "text": "shortness of breath",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      981,
+      1000
+    ],
+    "candidates": []
+  },
+  {
+    "text": "đau rát khi đi tiểu",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1071,
+      1090
+    ]
+  },
+  {
+    "text": "va phải cánh tay phải",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      1261,
+      1282
+    ],
+    "candidates": [
+      "I45.0"
+    ]
+  },
+  {
+    "text": "bụng phải",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      1286,
+      1295
+    ],
+    "candidates": [
+      "R10"
+    ]
+  },
+  {
+    "text": "đánh trống ngực",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [
+      "isNegated"
+    ],
+    "position": [
+      1335,
+      1350
+    ]
+  },
+  {
+    "text": "ngã",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1375,
+      1378
+    ]
+  },
+  {
+    "text": "lasix",
+    "type": "THUỐC",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      1440,
+      1445
+    ],
+    "candidates": [
+      "310429"
+    ]
+  },
+  {
+    "text": "lasix iv",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      1720,
+      1728
+    ]
+  },
+  {
+    "text": "morphine",
+    "type": "THUỐC",
+    "assertions": [],
+    "position": [
+      1740,
+      1748
+    ],
+    "candidates": [
+      "895014"
+    ]
+  },
+  {
+    "text": "dilaudid",
+    "type": "THUỐC",
+    "assertions": [],
+    "position": [
+      1760,
+      1768
+    ],
+    "candidates": [
+      "897696"
+    ]
+  },
+  {
+    "text": "metoprolol",
+    "type": "THUỐC",
+    "assertions": [],
+    "position": [
+      1783,
+      1793
+    ],
+    "candidates": [
+      "866511"
+    ]
+  },
+  {
+    "text": "diltiazem",
+    "type": "THUỐC",
+    "assertions": [],
+    "position": [
+      1813,
+      1822
+    ],
+    "candidates": [
+      "831054"
+    ]
+  }
+]

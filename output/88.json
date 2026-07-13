@@ -1,0 +1,100 @@
+[
+  {
+    "text": "Đái tháo đường típ 1",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      48,
+      68
+    ],
+    "candidates": [
+      "E10"
+    ]
+  },
+  {
+    "text": "viêm thần kinh ngoại biên",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      83,
+      108
+    ],
+    "candidates": [
+      "G90.0"
+    ]
+  },
+  {
+    "text": "Viêm gan virus C",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      115,
+      131
+    ],
+    "candidates": [
+      "B15"
+    ]
+  },
+  {
+    "text": "Tăng áp động mạch phổi mức độ trung bình",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      143,
+      183
+    ],
+    "candidates": [
+      "I27.0"
+    ]
+  },
+  {
+    "text": "U lympho không hodgkin tế bàoB lớn lan toả",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      189,
+      231
+    ],
+    "candidates": [
+      "C83.3"
+    ]
+  },
+  {
+    "text": "methadonekéo dài",
+    "type": "THUỐC",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      360,
+      376
+    ],
+    "candidates": [
+      "1000990"
+    ]
+  },
+  {
+    "text": "lasix",
+    "type": "THUỐC",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      383,
+      388
+    ],
+    "candidates": [
+      "310429"
+    ]
+  }
+]

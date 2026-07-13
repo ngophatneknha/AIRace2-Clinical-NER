@@ -1,0 +1,23 @@
+[
+  {
+    "text": "FNA của một nốt sần tuyến giáp phải có cấu trúc vi nang",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [],
+    "position": [
+      74,
+      129
+    ],
+    "candidates": [
+      "I51"
+    ]
+  },
+  {
+    "text": "sỏi mật",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      237,
+      244
+    ]
+  }
+]

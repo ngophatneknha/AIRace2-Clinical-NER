@@ -1,0 +1,202 @@
+[
+  {
+    "text": "tuyến thượng thận phải",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      127,
+      149
+    ],
+    "candidates": [
+      "I45.0"
+    ]
+  },
+  {
+    "text": "DC cardioversion",
+    "type": "THUỐC",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      244,
+      260
+    ],
+    "candidates": [
+      "2289222"
+    ]
+  },
+  {
+    "text": "thay thế bicarbonate",
+    "type": "THUỐC",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      338,
+      358
+    ],
+    "candidates": [
+      "428971"
+    ]
+  },
+  {
+    "text": "Thỉnh thoảng",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      563,
+      575
+    ]
+  },
+  {
+    "text": "viêm phổi thuỳ",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [],
+    "position": [
+      655,
+      669
+    ],
+    "candidates": [
+      "P23"
+    ]
+  },
+  {
+    "text": "không đặc hiệu chụp x-quang",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [],
+    "position": [
+      671,
+      698
+    ],
+    "candidates": []
+  },
+  {
+    "text": "điều trị vancomycin trong",
+    "type": "THUỐC",
+    "assertions": [],
+    "position": [
+      719,
+      744
+    ],
+    "candidates": [
+      "313570"
+    ]
+  },
+  {
+    "text": "ceftazidime trong",
+    "type": "THUỐC",
+    "assertions": [],
+    "position": [
+      776,
+      793
+    ],
+    "candidates": [
+      "1665021"
+    ]
+  },
+  {
+    "text": "amiodarone",
+    "type": "THUỐC",
+    "assertions": [],
+    "position": [
+      950,
+      960
+    ],
+    "candidates": [
+      "835956"
+    ]
+  },
+  {
+    "text": "thiếu máu",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1633,
+      1642
+    ]
+  },
+  {
+    "text": "máu trong trực tràng",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1653,
+      1673
+    ]
+  },
+  {
+    "text": "rung cuống nhĩ với đáp ứng thất nhanh",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [],
+    "position": [
+      1724,
+      1761
+    ],
+    "candidates": []
+  },
+  {
+    "text": "rối loạn cân bằng kiềm toan phối hợp",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [],
+    "position": [
+      1786,
+      1822
+    ],
+    "candidates": [
+      "D81"
+    ]
+  },
+  {
+    "text": "sưng nhẹ",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1831,
+      1839
+    ]
+  },
+  {
+    "text": "đau nhẹ ở mắt cá chân trái",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1841,
+      1867
+    ]
+  },
+  {
+    "text": "sưng",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      2482,
+      2486
+    ]
+  },
+  {
+    "text": "suy thận cấp",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [],
+    "position": [
+      2877,
+      2889
+    ],
+    "candidates": [
+      "S37.0"
+    ]
+  },
+  {
+    "text": "tái phát u ác trực tràng",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [],
+    "position": [
+      2892,
+      2916
+    ],
+    "candidates": [
+      "F33.8"
+    ]
+  }
+]

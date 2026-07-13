@@ -1,0 +1,259 @@
+[
+  {
+    "text": "Tăng lipid máu",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      55,
+      69
+    ],
+    "candidates": []
+  },
+  {
+    "text": "Đái tháo đường típ 2",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      72,
+      92
+    ],
+    "candidates": [
+      "E11"
+    ]
+  },
+  {
+    "text": "bệnh tim mạch do xơ vữa động mạch sau CABG",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      95,
+      137
+    ],
+    "candidates": [
+      "T82.2"
+    ]
+  },
+  {
+    "text": "CABG",
+    "type": "THUỐC",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      133,
+      137
+    ],
+    "candidates": []
+  },
+  {
+    "text": "suy tim",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      140,
+      147
+    ],
+    "candidates": [
+      "I50"
+    ]
+  },
+  {
+    "text": "Tăng huyết áp phổi",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      189,
+      207
+    ],
+    "candidates": [
+      "I27.0"
+    ]
+  },
+  {
+    "text": "Tăng huyết áp",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      189,
+      202
+    ],
+    "candidates": [
+      "I10"
+    ]
+  },
+  {
+    "text": "lasix",
+    "type": "THUỐC",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      272,
+      277
+    ],
+    "candidates": [
+      "310429"
+    ]
+  },
+  {
+    "text": "khó thở khi gắng sức nhẹ",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      352,
+      376
+    ]
+  },
+  {
+    "text": "ho khan ho",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      379,
+      389
+    ]
+  },
+  {
+    "text": "phù",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      397,
+      400
+    ]
+  },
+  {
+    "text": "khó thở khi nằm",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      419,
+      434
+    ]
+  },
+  {
+    "text": "Suy tim",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      485,
+      492
+    ],
+    "candidates": [
+      "I50"
+    ]
+  },
+  {
+    "text": "mệt mỏi",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      592,
+      599
+    ]
+  },
+  {
+    "text": "khó thở",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      603,
+      610
+    ]
+  },
+  {
+    "text": "ho",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      630,
+      632
+    ]
+  },
+  {
+    "text": "graft SVG bị tắc",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [],
+    "position": [
+      812,
+      828
+    ],
+    "candidates": [
+      "T83"
+    ]
+  },
+  {
+    "text": "Bệnh động mạch vành phải nặng hơn với 60 RPL",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [],
+    "position": [
+      852,
+      896
+    ],
+    "candidates": [
+      "I45.0"
+    ]
+  },
+  {
+    "text": "Động mạch vành trái bình thường",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [],
+    "position": [
+      913,
+      944
+    ],
+    "candidates": [
+      "Q35"
+    ]
+  },
+  {
+    "text": "áp lực nạp tăng",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [],
+    "position": [
+      947,
+      962
+    ],
+    "candidates": [
+      "E16.3"
+    ]
+  },
+  {
+    "text": "áp lực tâm thu phổi ở",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [],
+    "position": [
+      965,
+      986
+    ],
+    "candidates": [
+      "I26"
+    ]
+  },
+  {
+    "text": "áp lực tĩnh mạch bít",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [],
+    "position": [
+      989,
+      1009
+    ],
+    "candidates": [
+      "I82"
+    ]
+  }
+]

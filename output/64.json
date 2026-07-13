@@ -1,0 +1,168 @@
+[
+  {
+    "text": "viêm",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      109,
+      113
+    ],
+    "candidates": [
+      "H30"
+    ]
+  },
+  {
+    "text": "Tiếp tục đau tại thời điểm xuất viện khỏi lần nhập viện trước",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      179,
+      240
+    ],
+    "candidates": [
+      "G14"
+    ]
+  },
+  {
+    "text": "viêm",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      359,
+      363
+    ],
+    "candidates": [
+      "H30"
+    ]
+  },
+  {
+    "text": "táo bón trở nên tồi tệ hơn gần đây",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      508,
+      542
+    ]
+  },
+  {
+    "text": "sốt",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [
+      "isNegated"
+    ],
+    "position": [
+      958,
+      961
+    ]
+  },
+  {
+    "text": "đi tiêu bình thường",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1010,
+      1029
+    ]
+  },
+  {
+    "text": "không ra máu",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1031,
+      1043
+    ]
+  },
+  {
+    "text": "đau",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1099,
+      1102
+    ]
+  },
+  {
+    "text": "sử dụng ciproflagyl trong lần nhập viện trước",
+    "type": "KẾT_QUẢ_XÉT_NGHIỆM",
+    "position": [
+      1254,
+      1299
+    ]
+  },
+  {
+    "text": "được kiểm soát trung bình bằng percocet",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      1369,
+      1408
+    ],
+    "candidates": [
+      "X00"
+    ]
+  },
+  {
+    "text": "chóng mặt",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [
+      "isNegated"
+    ],
+    "position": [
+      1446,
+      1455
+    ]
+  },
+  {
+    "text": "hoa mắt",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [
+      "isNegated"
+    ],
+    "position": [
+      1468,
+      1475
+    ]
+  },
+  {
+    "text": "đổ mồ hôi qua đêm",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1572,
+      1589
+    ]
+  },
+  {
+    "text": "viêm túi mật",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [],
+    "position": [
+      1718,
+      1730
+    ],
+    "candidates": [
+      "B26"
+    ]
+  },
+  {
+    "text": "viêm",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [],
+    "position": [
+      1718,
+      1722
+    ],
+    "candidates": [
+      "H30"
+    ]
+  }
+]

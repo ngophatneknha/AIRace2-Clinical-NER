@@ -1,0 +1,138 @@
+[
+  {
+    "text": "tăng calci máu",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      61,
+      75
+    ]
+  },
+  {
+    "text": "U ác của đại tràng",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      123,
+      141
+    ],
+    "candidates": [
+      "C18"
+    ]
+  },
+  {
+    "text": "ngất xỉu",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      504,
+      512
+    ]
+  },
+  {
+    "text": "khó thở",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [
+      "isNegated"
+    ],
+    "position": [
+      683,
+      690
+    ]
+  },
+  {
+    "text": "chóng mặt",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [
+      "isFamily"
+    ],
+    "position": [
+      692,
+      701
+    ]
+  },
+  {
+    "text": "nhồi máu cũ nhỏ ở vỏ não đỉnh trái",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      796,
+      830
+    ],
+    "candidates": [
+      "I25.2"
+    ]
+  },
+  {
+    "text": "nhồi máu cũ nhỏ",
+    "type": "KẾT_QUẢ_XÉT_NGHIỆM",
+    "position": [
+      796,
+      811
+    ]
+  },
+  {
+    "text": "nhồi máu",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      796,
+      804
+    ],
+    "candidates": [
+      "I21"
+    ]
+  },
+  {
+    "text": "tổn thương cấp tính",
+    "type": "KẾT_QUẢ_XÉT_NGHIỆM",
+    "position": [
+      841,
+      860
+    ]
+  },
+  {
+    "text": "đau ngực",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      895,
+      903
+    ]
+  },
+  {
+    "text": "ngã trong bồn tắm năm ngoái",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1083,
+      1110
+    ]
+  },
+  {
+    "text": "Laxis 20mg tiêm tĩnh mạch",
+    "type": "THUỐC",
+    "assertions": [],
+    "position": [
+      1441,
+      1466
+    ],
+    "candidates": []
+  },
+  {
+    "text": "Natriclori 0.9 %  tĩnh mạch",
+    "type": "THUỐC",
+    "assertions": [],
+    "position": [
+      1486,
+      1513
+    ],
+    "candidates": []
+  }
+]

@@ -1,0 +1,2065 @@
+{
+  "translations": {
+    "metoprolol 25mg po bid": "metoprolol 25 mg po qd",
+    "doxycycline": "doxycycline",
+    "atenolol": "atenolol",
+    "đánh trống ngực": "palpitations",
+    "khó thở nhẹ khó thở": "shortness of breath",
+    "cảm giác thắt chặt ngực vùng trước tim": "anginal chest pain",
+    "tăng đánh trống ngực": "palpitation",
+    "khó thở": "dyspnea",
+    "nhịp xoang chiếm ưu thế": "atriial dominance",
+    "ngoại tâm thu nhĩ": "atrial septum defect",
+    "ngoại tâm thu thất xuất hiện thường xuyên": "ventricular septal defect",
+    "Khó thở nhẹ khó thở": "Hyperventilation syndrome",
+    "Nhịp xoang chiếm ưu thế": "Sinus rhythm dominant",
+    "aspirin 325mg x 1": "Aspirin 325mg x 1",
+    "xơ gan do rượu": "fatty liver disease",
+    "cảm thấy mệt mỏi nhiều khi gắng sức trong tuần qua": "fatigue often requiring effort in the past week",
+    "Tăng đánh trống ngực": "Palpitation",
+    "Cảm thấy mệt mỏi nhiều khi gắng sức trong tuần qua": "Fatigue often occurring after exertion this week",
+    "bệnh tim mạch do xơ vữa động mạch": "atherosclerotic heart disease",
+    "tăng huyết áp": "hypertension",
+    "phình động mạch chủ nhỏ": "small cerebral aneurysm",
+    "không tuân thủ điều trị bằng thuốc": "non-adherence to medication",
+    "không choáng váng, chóng mặt, buồn nôn, đánh trống ngực, hoặc đau ngực": "dizziness, vertigo, nausea, palpitations, or chest pain",
+    "đau chân": "pain in the foot",
+    "vị trí: Chân": "location: Foot",
+    "mức độ nghiêm trọng: N/A": "severity: Not applicable (N/A)",
+    "thời gian: N/A": "duration: Not applicable (N/A)",
+    "tần suất: N/A": "frequency: Not applicable (N/A)",
+    "chiếu xạ: N/A": "radiation: Not applicable (N/A)",
+    "các yếu tố làm nặng thêm: Đi bộ vài chặng": "factors that worsen: Walking a few steps",
+    "các yếu tố làm giảm: N/A": "factors that improve: Not applicable (N/A)",
+    "các triệu chứng liên quan: N/A": "related symptoms: Not applicable (N/A)",
+    "đau ngực": "chest pain",
+    "vị trí: Ngực": "location: Chest",
+    "các yếu tố làm nặng thêm: Gắng sức": "factors that worsen: Exertion",
+    "khó thở khi gắng sức": "shortness of breath during exertion",
+    "vị trí: N/A": "location: Not applicable (N/A)",
+    "khó thở về đêm": "shortness of breath at night",
+    "các yếu tố làm nặng thêm: N/A": "factors that worsen: Not applicable (N/A)",
+    "khó thở khi nằm": "shortness of breath when lying down",
+    "phù mắt cá chân": "edema of the foot",
+    "vị trí: Mắt cá chân": "location: Foot",
+    "Vị trí: Chân": "Foot",
+    "Mức độ nghiêm trọng: N/A": "Severity: N/A",
+    "Thời gian: N/A": "N/A",
+    "Tần suất: N/A": "N/A",
+    "Chiếu xạ: N/A": "Radiation: N/A",
+    "Các yếu tố làm nặng thêm: Đi bộ vài chặng": "Worsening factors: Walking in intervals",
+    "Các yếu tố làm giảm: N/A": "No Factors Reduction: N/A",
+    "Các triệu chứng liên quan: N/A": "N/A",
+    "Vị trí: Ngực": "Nipple",
+    "Các yếu tố làm nặng thêm: Gắng sức": "Compounding Factors: Stress",
+    "Vị trí: N/A": "N/A",
+    "Các yếu tố làm nặng thêm: N/A": "No Added Factors: N/A",
+    "Vị trí: Mắt cá chân": "Plantar region",
+    "NSAID": "Non-Steroidal Anti-Inflammatory Drug",
+    "omeprazole": "Omeprazole",
+    "viêm dạ dày": "Gastritis",
+    "sỏi đoạn cuối ống mật chủ": "Stone of the common bile duct",
+    "tăng lipid máu": "hyperlipidemia",
+    "bệnh trào ngược dạ dày- thực quản": "gastroesophageal reflux disease (GERD)",
+    "náo động mạch": "arrhythmia",
+    "viêm gan do men": "hepatitis due to alcohol",
+    "tắc nghẽn đường mật": "obstruction of bile duct",
+    "đặt stent đường mật": "stenting of bile duct",
+    "đặt nội khí quản": "placement of endotracheal tube",
+    "đặt catheter động mạch": "placement of arterial catheter",
+    "đặt đường truyền tĩnh mạch ngoại vi": "placement of peripheral intravenous line",
+    "levophed": "levodipine",
+    "propofol": "propofol",
+    "phentolamine": "phenoxymethylpiperazine",
+    "Tăng huyết áp": "Hypertension",
+    "Đặt stent đường mật": "Mellitus pancreatic stent",
+    "Đặt nội khí quản": "Endotracheal Intubation",
+    "Đặt catheter động mạch": "Arterial catheterization",
+    "Đặt đường truyền tĩnh mạch ngoại vi": "Peripheral intravenous catheterization",
+    "nghẽn tắc": "stenosis",
+    "hẹp động mạch cảnh": "stenosis of the coronary arteries",
+    "được theo dõi định kỳ bằng siêu âm Doppler động mạch": "regular monitoring by ultrasonography of the arteries",
+    "nghẽn tắc và hẹp động mạch cảnh": "coronary artery stenosis and stenosis",
+    "can thiệp tái thông động mạch cảnh": "revascularization procedure of the coronary arteries",
+    "Nghẽn tắc": "Obstruction",
+    "Được theo dõi định kỳ bằng  siêu âm Doppler động mạch": "Regular monitoring by Doppler vascular ultrasound",
+    "rối loạn cảm xúc (trầm cảm)": "depression",
+    "hội chứng nghiện rượu": "alcohol use disorder",
+    "seroquel": "quetiapine fumarate",
+    "bệnh lý chất trắng": "white matter disease",
+    "ảnh hưởng của rượu (suy nghĩ)": "rational impairment due to alcohol",
+    "bệnh lý chất trắng không điển hình cho Bệnh đa xơ cứng": "atypical white matter disease not otherwise specified for multiple sclerosis",
+    "Rối loạn cảm xúc (trầm cảm)": "Depression",
+    "tuyến giáp": "thyroid",
+    "kim nhỏ": "needle",
+    "u cơ trơn tử cung": "uterine smooth muscle",
+    "iron": "iron",
+    "cả hai buồng trứng đều có vẻ bình thường": "both ovaries appear normal",
+    "Cả hai buồng trứng đều có vẻ bình thường": "Both ovaries appear normal.",
+    "mri vùng chậu thực tế không chẩn đoán được do không có mỡ nào trong cơ thể": "no MRI of the pelvis due to absence of fat in the body",
+    "siêu âm hôm nay": "today's ultrasound",
+    "khối u trực tràng với hình ảnh của một u ác trực tràng đáng kể": "colorectal mass with a significant colorectal neoplasm image",
+    "sinh thiết (trước đây)": "previous biopsy",
+    "bệnh gút không đặc hiệu": "gout unspecified",
+    "bệnh thận mạn, không đặc hiệu": "chronic kidney disease unspecified",
+    "ung thư đại tràng": "colorectal cancer",
+    "béo phì": "obesity",
+    "xơ gan mất bù": "hepatorenal syndrome",
+    "chọc dò màng phổi 3L4": "thoracentesis 3L4",
+    "chọc dò dịch ổ bụng 7L": "paracentesis 7L",
+    "thủ thuật TIPS": "transjugular intrahepatic portosystemic shunt procedure",
+    "U Sacoit tổn thương chủ yếu tại tim": "Acute myocardial injury",
+    "levofloxacin": "Levofloxacin",
+    "viêm phế quản do viêm phổi mắc phải cộng đồng ở bệnh nhân phức tạp": "Community-acquired pneumonia complicated by respiratory failure",
+    "Bệnh phổi kẽ do sử dụng corticoid liều cao kéo dài": "Chronic obstructive pulmonary disease (COPD)",
+    "hội chứng kháng enzym tổng hợp protein": "Combined protein enzyme deficiency syndrome",
+    "tăng huyết áp nguyên phát": "Essential hypertension",
+    "sinh thiết nội mạc tử cung gần đây": "Recent endometrial biopsy",
+    "corticoid liều cao kéo dài": "Long-term high-dose corticosteroids",
+    "thở oxy tại nhà": "Home oxygen therapy",
+    "tăng liều bactrim": "Increased dose of Bactrim",
+    "suy giảm miễn dịch do sử dụng corticoid kéo dài": "Immunosuppression due to prolonged use of corticosteroids",
+    "Hội chứng kháng enzym tổng hợp protein": "Enzyme defect syndrome",
+    "Tăng huyết áp nguyên phát": "Hypertension primary",
+    "Sinh thiết nội mạc tử cung gần đây": "Endometrial biopsy recently",
+    "Corticoid liều cao kéo dài": "High-dose corticosteroid prolonged",
+    "Thở oxy tại nhà": "Home oxygen therapy",
+    "Tăng liều bactrim": "Bactrim dose escalation",
+    "Suy giảm miễn dịch do sử dụng corticoid kéo dài": "Corticosteroid-induced immunosuppression",
+    "đau ngực trái: gián đoạn, không liên quan đến gắng sức": "angina pectoris intermittent, not related to exertion",
+    "khó thở: không liên quan đến gắng sức, được cho là do dị ứng theo mùa và dị ứng phấn hoa": "dyspnea not related to exertion, suspected due to seasonal and pollen allergy",
+    "chóng mặt: các đợt kéo dài vài phút, đến rồi đi": "vertigo episodes lasting a few minutes, come and go",
+    "các nghiệm pháp gắng sức trước đây cho kết quả bất thường": "previous exercise tests with abnormal results",
+    "xạ hình tưới máu cơ tim gần đây cho thấy thiếu máu cơ tim vùng dưới và thành bên": "recent coronary angiography showing subendocardial ischemia and anterolateral ischemia",
+    "được chỉ định đánh giá phẫu thuật bắc cầu động mạch vành": "prescribed for evaluation of coronary artery bypass graft surgery",
+    "chẩn đoán sơ bộ : Bệnh động mạch vành mạn tính có thiếu máu cơ tim, hẹp 60% đoạn gần động mạch liên thất trước trái": "preliminary diagnosis: chronic coronary artery disease with subendocardial ischemia, 60% stenosis near the left anterior descending artery",
+    "Các nghiệm pháp gắng sức trước đây cho kết quả bất thường": "Past maximal effort tests with abnormal results",
+    "Xạ hình tưới máu cơ tim gần đây cho thấy thiếu máu cơ tim vùng dưới và thành bên": "Subendocardial myocardial perfusion recently shown to have subendocardial ischemia",
+    "Được chỉ định đánh giá phẫu thuật bắc cầu động mạch vành": "Coronary artery bypass graft evaluation",
+    "Chẩn đoán sơ bộ : Bệnh động mạch vành mạn tính có thiếu máu cơ tim, hẹp 60% đoạn gần động mạch liên thất trước trái": "Acute Coronary Syndrome due to Chronic Coronary Disease with Myocardial Infarction and 60% Stenosis of the Left Anterior Descending Artery",
+    "xuất huyết nội sọ không do chấn thương": "intracranial hemorrhage, non-traumatic",
+    "ung thư biểu mô tuyến đại tràng": "colon adenocarcinoma",
+    "bệnh phổi tắc nghẽn mạn tính": "chronic obstructive pulmonary disease",
+    "đái tháo đường": "diabetes mellitus",
+    "phẫu thuật mở cắt nối trực tràng/đại tràng sigma vì ung thư tuyến đại tràng": "transverse rectum/sigmoid resection for colon adenocarcinoma with open anastomosis",
+    "viêm phổi bệnh viện": "hospital-acquired pneumonia",
+    "rung nhĩ kèm nhịp nhanh trên thất": "atriial fibrillation with rapid ventricular response",
+    "Ung thư biểu mô tuyến đại tràng": "Colon carcinoma",
+    "Đái tháo đường": "Diabetes mellitus",
+    "Phẫu thuật mở cắt nối trực tràng/đại tràng sigma vì ung thư tuyến đại tràng": "Rectal/sigmoid resection for colorectal cancer",
+    "Viêm phổi bệnh viện": "Hospital pneumonia",
+    "Rung nhĩ kèm nhịp nhanh trên thất": "Atrial Flutter with Atrioventricular Conduction Disturbance",
+    "viêm thực quản": "Esophagitis",
+    "tylenol và advil": "Tylenol and Advil",
+    "khám bác sĩ chăm sóc chính hai lần": "Doctor's visit twice",
+    "nhaoaj viện tại khoa cấp cứu": "emergency department",
+    "dẫn lưu áp xe": "deep vein thrombosis",
+    "điều trị thêm, dùng kháng sinh tĩnh mạch và mri": "additional treatment, intravenous antibiotics, MRI",
+    "khám bác sĩ chăm sóc chính  hai lần": "Doctor's visit twice",
+    "nữ": "female",
+    "thuyên tắc tĩnh mạch sâu chi dưới ở chân trái": "deep vein thrombosis of the left lower extremity",
+    "thuốc nội tiết tố nữ": "estrogen medication",
+    "thuyên tắc mạch phổi": "pulmonary embolism",
+    "bóc tách động mạch chủ loại B": "dissection type B of the aorta",
+    "Thuyên tắc tĩnh mạch sâu chi dưới ở chân trái": "Deep vein thrombosis of the left lower extremity",
+    "ung thư phổi không tế bào nhỏ": "small cell lung cancer",
+    "di căn não vùng trán phải dã phẫu thuật lấy u": "metastatic brain tumor right frontal lobe, resected",
+    "tắc mạch huyết khối tĩnh mạch chủ dưới (IVC) và tĩnh mạch chủ trên (SVC)": "venous thrombosis of the inferior vena cava and superior vena cava",
+    "sa van hai lá": "mitral valve regurgitation",
+    "lấy u di căn bán cầu não phải": "metastatic tumor right hemisphere, resected",
+    "vicodin (uống không thấy giảm đau)": "Vicodin (pain not relieved)",
+    "Ung thư phổi không tế bào nhỏ": "Non-small cell lung cancer",
+    "Di căn não vùng trán phải dã phẫu thuật lấy u": "Brain metastasis, frontal lobe, postoperative, with residual tumor",
+    "Tắc mạch huyết khối tĩnh mạch chủ dưới (IVC) và tĩnh mạch chủ trên (SVC)": "Upper and Lower Pulmonary Veins Occlusion",
+    "Sa van hai lá": "Saddle hemangioma",
+    "bệnh thận mạn": "chronic kidney disease",
+    "nhồi máu cơ tim gần đây": "recent myocardial infarction",
+    "rung nhĩ kịch phát": "paroxysmal atrial fibrillation",
+    "tăng sản tuyến tiền liệt": "prostate enlargement",
+    "metoprolol (reduced from 50mg to 25mg daily)": "metoprolol reduced from 50 mg to 25 mg daily",
+    "desmopressin": "desmopressin",
+    "cựu chiến binh Thế chiến II": "WWII veteran",
+    "rối loạn dáng đi với nhiều lần ngã": "ataxia with frequent falls",
+    "thường xuyên luyện tập, đi bộ 20 phút mỗi ngày trên máy chạy bộ": "regular exercise, walking 20 minutes daily on a treadmill",
+    "có thể tự đi lại và lái xe sau ngã": "able to ambulate and drive after fall",
+    "gọi xe cứu thương": "call an ambulance",
+    "gãy cổ xương đùi phải, lún đầu dưới": "right femoral neck fracture with subcapital displacement",
+    "gãy xương hông phải: gãy cổ xương đùi phải, lún đầu dưới": "right hip fracture: right femoral neck fracture with subcapital displacement",
+    "đã phẫu thuật TURP (Transurethral Resection of the Prostate)": "transurethral resection of the prostate (TURP) performed",
+    "nhồi máu cơ tim vùng vách liên thất, mạn tính và đỉnh": "chronic and hypertrophic left ventricular wall infarction",
+    "rung nhĩ kịch phát liên tục kể từ Nhồi máu cơ tim": "persistent paroxysmal atrial fibrillation following myocardial infarction",
+    "tiểu đêm nhiều do tăng sản tuyến tiền liệt": "frequent nocturia due to prostate enlargement",
+    "Nhồi máu cơ tim gần đây": "Recent myocardial infarction",
+    "Cựu chiến binh Thế chiến II": "World War II veteran",
+    "Rối loạn dáng đi với nhiều lần ngã": "Ataxia with frequent falls",
+    "Có thể tự đi lại và lái xe sau ngã": "Mobility and driving ability restored after fall",
+    "Gọi xe cứu thương": "Ambulance Transport",
+    "Gãy xương hông phải: gãy cổ xương đùi phải, lún đầu dưới": "Femoral neck fracture, subcapital débridement",
+    "Nhồi máu cơ tim vùng vách liên thất, mạn tính và đỉnh": "Severe chronic anterior wall myocardial infarction",
+    "tiểu đêm nhiều  do  tăng sản tuyến tiền liệt": "Enlarged Prostate",
+    "suy tim, không đặc hiệu": "congestive heart failure, unspecified",
+    "bệnh mạch máu": "vascular disease",
+    "aspirin 325mg hằng ngày": "aspirin 325 mg daily",
+    "khối máu tụ dưới màng cứng bán cấp hai bên": "hematoma of the dura mater, bilateral, subacute",
+    "ăng huyết áp": "hypertension",
+    "riối loạn lipid máu": "lipid disorder",
+    "tụ máu dưới màng cứng mạn tính": "chronic stenosis of the carotid artery",
+    "ngã": "fall",
+    "Bệnh tim mạch do xơ vữa động mạch": "Coronary artery disease",
+    "ung thư vú trái giai IIIB ung thư vú trái": "breast carcinoma stage IIIb, left breast",
+    "cắt bỏ tuyến vú trái đơn giản": "simple mastectomy of the left breast",
+    "thủ thuật nạo hạch gác rồng bên trái": "left psoas muscle dissection procedure",
+    "ung thư vú trái": "left breast cancer",
+    "tách thành động mạch chủ": "aneurysm of the main artery",
+    "liệt hai chân": "paraplegia",
+    "thủ thuật can thiệp nội mạch qua đường vào động mạch đùi phải": "percutaneous transluminal angioplasty of the right femoral artery",
+    "rò động - tĩnh mạch đùi phải": "femoral arteriovenous fistula",
+    "thủ thuật can thiệp": "interventional procedure",
+    "Rò động - tĩnh mạch đùi phải": "Deep Vein Thrombosis of the Right Calf",
+    "hội chứng turner": "turner syndrome",
+    "thuyên tắc phổi": "pulmonary embolism",
+    "coumadin": "warfarin",
+    "cắt đại tràng nhiều năm trước": "colectomy in the past",
+    "gần đây nhập viện để đánh giá tổng quát về tiêu hóa": "recently hospitalized for a general evaluation of digestion",
+    "cảm thấy khó nuốt": "difficulty swallowing",
+    "albuterolipratropium nebs x2": "albuterol/ipratropium nebulizer x 2",
+    "metoprolol 5mg iv x2": "metoprolol 5 mg IV x 2",
+    "Ung thư đại tràng": "Colon cancer",
+    "Thuyên tắc phổi": "Pulmonary veins",
+    "Cắt đại tràng nhiều năm trước": "Colon resection years ago",
+    "Gần đây nhập viện để đánh giá tổng quát về tiêu hóa": "Recent hospitalization for general evaluation of digestion",
+    "cảm thấy  khó nuốt": "Difficulty swallowing",
+    "viêm tụy": "pancreatitis",
+    "rung nhĩ": "atrial fibrillation",
+    "phẫu thuật cắt bỏ tuyến tiền liệt (u ác của tuyến tiền liệt)": "prostatectomy for prostate cancer",
+    "rối loạn cảm xúc lưỡng cực khác": "other mood disorders",
+    "eliquis": "Eliquis",
+    "viêm túi mật cấp": "acute pancreatitis",
+    "bệnh bạch cầu dòng tủy mãn tính": "chronic myeloid leukemia",
+    "tăng cholesterol máu đơn thuần": "simple hypercholesterolemia",
+    "glievoc": "glibenclamide",
+    "allopurinol": "allo-purinol",
+    "thuốc giảm đau": "pain medication",
+    "Bệnh bạch cầu dòng tủy mãn tính": "Chronic myeloid leukemia",
+    "Thuốc giảm đau": "Analgesic",
+    "nhiễm khuẩn đường tiết niệu, vị trí không xác định": "UTI unspecified location",
+    "thái máy tốt": "good uterine contraction",
+    "thai máy tốt": "Thyroid function",
+    "viêm tuyến mồ hôi": "miliaria",
+    "không có cải thiện": "",
+    "rung nhĩ kèm đáp ứng thất nhanh mới ở mức 130-150": "atrial fibrillation with rapid ventricular response up to 150 bpm",
+    "nhịp tim chậm tương đối": "bradycardia",
+    "ERCP": "Endoscopic Retrograde Cholangiopancreatography",
+    "tự tử: thụ động, diễn ra liên tục, tưởng tượng về cái chết mãn tính kể từ khi ly hôn": "suicide: passive, continuous, fantasy of chronic death from divorce",
+    "lú lẫn: từng đợt": "Transient confusion",
+    "chóng mặt": "Vertigo",
+    "khó khăn về thị lực gần": "Near visual difficulty",
+    "rối loạn thị giác: nhìn thấy con cái ở góc mắt": "Pseudoachromatopsia",
+    "ảo giác thị giác, Ảo thanh (AH): có vẻ là ảo giác hơn là ảo ảnh thực sự": "Auditory hallucination",
+    "các yếu tố nguy cơ liên quan: hội chứng nghiện rượu": "risky drinking syndrome",
+    "được yêu cầu ký một mẫu đơn cam kết đảm bảo an toàn trong 24 giờ trước khi bắt đầu chương trình điều trị bán trú": "Patient commitment form required within 24 hours prior to residential treatment initiation",
+    "đánh giá thần kinh để tìm bệnh lý chất trắng": "white matter lesion assessment",
+    "Ảo giác do rượu (suy nghĩ)": "Alcohol hallucination (delusion)",
+    "không được coi là thực sự loạn thần": "Not considered truly insane",
+    "Lú lẫn: từng đợt": "Transient confusion",
+    "Khó khăn về thị lực gần": "Near visual difficulty",
+    "Các yếu tố nguy cơ liên quan: hội chứng nghiện rượu": "Risky drinking syndrome",
+    "Được yêu cầu ký một mẫu đơn cam kết đảm bảo an toàn trong 24 giờ trước khi bắt đầu chương trình điều trị bán trú": "Patient commitment form required within 24 hours prior to residential treatment initiation",
+    "Không được coi là thực sự loạn thần": "Not considered truly insane",
+    "nốt tuyến giáp thùy trái": "thyroid nodule, right lobe",
+    "tăng cân nhiều": "overweight",
+    "tăng áp lực tĩnh mạch cửa": "portal hypertension",
+    "cổ trướng": "ascites",
+    "tràn dịch màng phổi": "pneumothorax",
+    "liệu pháp lợi tiểu": "diuretic therapy",
+    "tylenol": "acetaminophen",
+    "các đợt kéo dài vài phút": "episodes lasting a few minutes",
+    "bệnh động mạch vành mạn tính có thiếu máu cơ tim, hẹp 60% đoạn gần động mạch liên thất trước trái": "chronic coronary artery disease with myocardial infarction and 60% stenosis near the left anterior descending artery",
+    "Bệnh động mạch vành mạn tính có thiếu máu cơ tim, hẹp 60% đoạn gần động mạch liên thất trước trái": "Coronary artery disease with chronic total occlusion and 60% stenosis of the proximal left anterior descending coronary artery",
+    "không đặc hiệu": "non-specific",
+    "nhịp nhanh trên thất": "fast heart rate",
+    "bệnh trào ngược dạ dày- thực quản không có viêm thực quản": "GERD without esophagitis",
+    "chẩn đoán hình ảnh: siêu âm vùng cổ phải (scm)": "Imaging diagnosis: Right neck ultrasound (SCM)",
+    "hút 0.5cc dịch mủ": "Aspirate 0.5 cc pus",
+    "dẫn lưu dịch mủ/dịch chứa": "Drain pus/fluid",
+    "chẩn đoán hình ảnh\n- siêu âm vùng cổ phải (scm)": "Cervical right quadrant ultrasound (CQRU)",
+    "Hút 0.5cc dịch mủ": "Mucous Extraction 0.5cc",
+    "Dẫn lưu dịch mủ/dịch chứa": "Drainage of pus fluid/cystic fluid",
+    "nhồi máu cơ tim": "myocardial infarction",
+    "phẫu thuật TURP": "transurethral resection of the prostate",
+    "gãy cổ xương đùi di lệch": "displaced femoral neck fracture",
+    "chấn thương tù ở Chi dưới phải (RLE)": "reduced lower extremity injury",
+    "vết thương hở phần khác của chi dưới": "open wound elsewhere in the lower limb",
+    "Nhồi máu cơ tim": "Myocardial Infarction",
+    "Chấn thương tù ở Chi dưới phải (RLE)": "Posterior Lower Limb Hemorrhage",
+    "xơ vữa động mạch": "atherosclerosis",
+    "xuất huyết dưới nhện": "intracerebral hemorrhage",
+    "Rối loạn lipid máu": "Hyperlipidemia",
+    "ung thư vú trái giai IIIB": "breast cancer stage IIIb",
+    "động mạch chủ": "main artery",
+    "rung động tại vị trí lỗ rò": "murmur at perforation site",
+    "gleevec": "",
+    "điều trị nhiễm khuẩn đường tiết niệu, vị trí không xác định": "urinary tract infection unspecified location",
+    "đái tháo đường típ 2": "type 2 diabetes mellitus",
+    "rung nhĩ kèm đáp ứng thất nhanh": "atrioventricular nodal reentrant tachycardia",
+    "nhiễm khuẩn huyết do tụ cầu vàng nhạy cảm methicillin": "staphylococcal bacteremia sensitive to methicillin",
+    "thuốc: albuterol 2 lần": "albuterol twice daily",
+    "guaiifenesin": "guaifenesin",
+    "furosemide 40 mg đường uống": "furosemide 40 mg oral",
+    "Đái tháo đường típ 2": "Type 2 Diabetes Mellitus",
+    "Rung nhĩ": "Atrial Fibrillation",
+    "Rung nhĩ kèm đáp ứng thất nhanh": "Atrial Flutter with Rapid Response",
+    "ung albuterol 2 lần": "Albuterol 2 times",
+    "ngưng thở khi ngủ": "sleep apnea",
+    "suy tim": "heart failure",
+    "dị ứng furosemide": "furosemide allergy",
+    "bỏ lỡ 3 ngày dùng một số thuốc vì quên đổ thuốc vào hộp (tuần qua)": "missed doses of some medications for 3 days in a week",
+    "gọi EMS": "call EMS",
+    "EMS cho bệnh nhân thở oxy qua mask không hồi phục (NRB)": "EMS patient unable to breathe oxygen via mask (NRB)",
+    "EMS đưa bệnh nhân đến khoa Cấp cứu": "EMS transports patient to the Emergency Department",
+    "bumetanide 2mg iv": "bumetanide 2 mg IV",
+    "vancomycin 1 gram": "vancomycin 1 g",
+    "levofloxacin 750mg iv": "levofloxacin 750 mg IV",
+    "aspirin 325mg": "aspirin 325 mg",
+    "albuterolipratropium nebulizer": "albuterol/ipratropium nebulizer",
+    "methylprednisolone 125mg iv": "methylprednisolone 125 mg IV",
+    "lợi tiểu 600cc": "diuretic 600 mL",
+    "Dị ứng furosemide": "Furosemide allergy",
+    "viêm loét đại tràng": "ulcerative colitis",
+    "Bệnh gan do rượu": "alcoholic liver disease",
+    "phẫu thuật tạo hậu môn nhân tạo kiểu túi nối hồi tràng - hậu môn": "prosthetic transanal pouch-anal anorectoplasty",
+    "thuốc giảm đau opioid": "opioid analgesics",
+    "viêm loét đại tràng trong nhiều năm qua": "chronic ulcerative colitis",
+    "Bệnh gan do rượu ở vị trí 35cm": "alcoholic liver disease at 35 cm",
+    "Viêm loét đại tràng": "Ulcerative Colitis",
+    "Viêm loét đại tràng trong nhiều năm qua": "Ulcerative Colitis",
+    "bạch cầu dòng tủy mãn tính": "chronic myeloid leukemia",
+    "hi hẹp ống sống": "stenosis of the ureter",
+    "giả gout": "gout-like arthritis",
+    "tăng men gan": "hepatomegaly",
+    " hẹp ống sống": "stenosis",
+    "Giả gout": "Gout",
+    "Tăng men gan": "Ascites",
+    "Bệnh thận đa nang": "Polycystic kidney disease",
+    "phẫu thuật tái tạo niệu quản trái": "Left ureteral reconstruction surgery",
+    "azathioprine": "Azathioprine",
+    "prograf (dose decreased from 5mg bid to 1mg bid)": "Prograf (Dose reduced from 5 mg twice daily to 1 mg twice daily)",
+    "cellcept": "Cyclosporine A",
+    "gian đoạn giữa (pcr là dương tính với virus bk)": "Intermediate phase (PCR is positive for BK virus)",
+    "prograf dose decreased from 5mg bid to 1mg bid": "Prograf (Dose reduced from 5 mg twice daily to 1 mg twice daily)",
+    "lo ngại về đào thải": "Concern about rejection",
+    "sinh thiết ghép thận không có bằng chứng đào thải kháng thể hữu hình cấp tính": "Transplant biopsy without evidence of acute humoral rejection",
+    "Giai đoạn giữa (pcr là dương tính với virus bk)": "PCR positive for BK virus",
+    "Lo ngại về đào thải": "Dysfunction",
+    "bệnh thận mạn tính": "chronic kidney disease",
+    "torsemide": "torsemide",
+    "insulin glargine": "glargine insulin",
+    "isosorbide": "isosorbide",
+    "rosuvastatin (Crestor)": "rosuvastatin",
+    "carvedilol": "carvedilol",
+    "Bệnh thận mạn tính": "Chronic kidney disease",
+    "Torsemide": "Torsemide",
+    "Insulin glargine": "Insulin Glargine",
+    "Isosorbide": "Isosorbide",
+    "Rosuvastatin (Crestor)": "Rosuvastatin (without Crestor)",
+    "Carvedilol": "Carvedilol",
+    "bệnh tim mạch do xơ vữa động mạch đặt stent": "coronary artery disease with atherosclerotic plaques treated with stents",
+    "suy tim dãn tâm thu giữ nguyên trương lực": "congestive heart failure",
+    "Suy tim dãn tâm thu giữ nguyên trương lực": "Heart failure with preserved ejection fraction",
+    "sốt": "fever",
+    "níp tim nhanh": "tach (atrial fibrillation)",
+    "suy thận cấp": "acute kidney injury",
+    "bất thường điện giải": "electrolyte abnormality",
+    "viêm túi mật thủng cấp tính": "ruptured pancreatic abscess",
+    "p tim nhanh": "Pulmonary hypertension",
+    "ngưng thở khi ngủ do tắc nghẽn": "sleep apnea, obstructive",
+    "mucinex d": "mucinex-d",
+    "giãn phế quản": "bronchospasm",
+    "phản ứng tốt với azithromycin": "good response to azithromycin",
+    "tylenol và mucinex d": "acetaminophen and mucinex-d",
+    "viêm dạ dày ruột do virus": "viral gastritis and enteritis",
+    "hội chứng ruột kích thích": "irritable bowel syndrome",
+    "loét tá tràng": "peptic ulcer of the stomach",
+    "viêm thực quản độ C": "C-type esophagitis",
+    "loét thực quản dưới 6 mm có điểm sắc tố": "focal submucosal esophageal ulcer less than 6 mm in diameter",
+    "loét sạch đáy ở tá tràng và hồi tràng sớm": "early clean base ulcer of the stomach and colon",
+    "Viêm thực quản độ C": "Coryza",
+    " sạch đáy ở tá tràng và hồi tràng sớm": "early shallow ulcerative lesions of the sigmoid and rectum",
+    "methadone": "methadone",
+    "cắt cụt nhiều ngón chân phải": "multiple amputation of the right toes",
+    "hẹp van động mạch chủ nghiêm trọng": "severe stenosis of the aortic valve",
+    "thực hiện siêu âm tim": "perform echocardiography",
+    "thực hiện thông tim để đánh giá trước phẫu thuật": "performed transesophageal echocardiography prior to surgery",
+    "đặt stent hỗ trợ cuộn dây phình mạch ACom bên phải": "implantation of a stent to support an aneurysm wrap of the right internal carotid artery",
+    "phẫu thuật nội mạch hóa động mạch cảnh": "endovascular repair of the carotid artery",
+    "tắc hẹp 80% động mạch thận trái L": "stenosis 80% renal artery left",
+    "chụp mạch máu thận": "renal angiography",
+    "stent": "stent",
+    "ung thư biểu mô tế bào mật không thể cắt bỏ": "malignant epithelial tumor of the pancreas unresectable",
+    "stent thành vách vĩnh viễn": "permanently stented",
+    "ung thư biểu mô tuyến": "adenocarcinoma",
+    "tiền sử bệnh lý rộng": "history of past illness",
+    "ngất xỉu do phản ứng thần kinh mạch máu sau cơn ngất": "syncope due to vasovagal reaction",
+    "không có chấn thương đầu gần đây": "no recent head injury",
+    "Tiền sử bệnh lý rộng": "History of broad medical condition",
+    "Không có chấn thương đầu gần đây": "No recent head injury",
+    "khối sa âm đạo": "uterine fibroid",
+    "Khối sa âm đạo": "Vaginal adenoma",
+    "hen suyễn": "asthma",
+    "amoxicillin": "amoxicillin",
+    "azithromycin": "azithromycin",
+    "prednisone": "prednisone",
+    "combivent nebs x3 every 20 minutes": "Combivent nebulized three times every 20 minutes",
+    "iv magnesium": "magnesium intravenous",
+    "đái tháo đường type 2": "diabetes mellitus, type 2",
+    "40meq po k": "40 meq oral k",
+    "40meq iv k": "40 meq intravenous k",
+    "Đái tháo đường type 2": "Type 2 Diabetes Mellitus",
+    "cắt bỏ ống dẫn mật chủ": "bypass pancreatic duct",
+    "cắt bỏ phân đoạn bên trái gan": "segmental resection of the left liver lobe",
+    "đã phẫu thuật nối ống gan - hỗng tràng vì nghi ngờ ung thư đường mật không thể cắt bỏ": "pancreaticoduodenectomy for suspected pancreatic duct cancer, bypassed",
+    "đã can thiệp chụp đường mật, đặt 3 stent đường mật lưu dài hạn": "endoscopic retrograde cholangiopancreatography with three permanent pancreatic duct stents placed",
+    "Augmentin": "Augmentin",
+    "Đã phẫu thuật nối ống gan - hỗng tràng vì nghi ngờ ung thư đường mật không thể cắt bỏ": "Reconstructed hepaticoduodenal anastomosis due to suspected pancreatic cancer intractable to resection",
+    "Đã can thiệp chụp đường mật, đặt 3 stent đường mật lưu dài hạn": "Percutaneous Cholecystostomy with Long-Term Placement of Three Pancreatic Stents",
+    "blốc nhĩ thất": "atrial flutter",
+    "suy giảm nhận thức": "dementia",
+    "cơn đau thắt ngực không ổn định cần can thiệp mạch vành": "unstable angina requiring percutaneous coronary intervention",
+    "Suy giảm nhận thức": "Cognitive impairment",
+    "Cơn đau thắt ngực không ổn định cần can thiệp mạch vành": "Unstable angina requiring coronary angioplasty",
+    "tái phát u ác trực tràng": "recurrent adenocarcinoma of the colon",
+    "ung thư biểu mô tế bào thận sau cắt bỏ một phần thận phải và tuyến thượng thận phải": "renal cell carcinoma after partial nephrectomy and ipsilateral adrenal gland resection",
+    "cắt bỏ một phần thận phải": "partial nephrectomy on the right kidney",
+    "cắt bỏ tuyến thượng thận phải": "adrenalectomy of the right adrenal gland",
+    "DC cardioversion": "direct current cardioversion",
+    "rung cuống nhĩ với đáp ứng thất nhanh": "atriial fibrillation with rapid response",
+    "rối loạn cân bằng kiềm toan phối hợp": "combined acid-base disturbance",
+    "viêm phổi thuỳ, không đặc hiệu chụp x-quang": "pulmonary embolism without specific X-ray findings",
+    "điều trị bằng vancomycin trong 7 ngày": "vancomycin for 7 days",
+    "ceftazidime trong 7 ngày": "ceftazidime for 7 days",
+    "amiodarone": "amiodarone",
+    "thay thế bicarbonate": "bicarbonate replacement",
+    "điều trị vancomycin trong 7 ngày": "vancomycin for 7 days",
+    "tăng huyết áp vô căn (nguyên phát)": "essential hypertension",
+    "bệnh rễ thần kinh tuỷ sống ở ngón tay cái": "radiculopathy of the spinal nerve root in the little finger",
+    "bệnh Graves": "Graves disease",
+    "nhịp tim chậm nặng và hạ huyết áp": "prolonged bradycardia and hypotension",
+    "intravenous fluids": "intravenous fluids",
+    "nhân trùng nhiễm trùng răng miệng gần đây": "recent dental infection of the periodontal membrane",
+    "co giật": "seizure",
+    "nhiễm trùng nhiễm trùng răng miệng gần đây": "recent dental infection",
+    "não úng thuỷ khác từ thời kỳ sơ sinh": "hydrocephalus not otherwise specified",
+    "phù gai thị": "retinopathy of prematurity",
+    "trào ngược mức độ nhẹ": "reflux grade 1",
+    "R BKpop-DP bypass bằng tĩnh mạch hiển": "Right Bypass with DP Arterial",
+    "đặt stent động mạch thận trái": "Left Renal Stent Placement",
+    "tiền sử Bệnh túi thừa ở cả ruột non và đại tràng": "history of multiple and extensive diverticulosis",
+    "colace": "Colace",
+    "bệnh nhân gọi cho bác sĩ chăm sóc chính (PCP)": "patient contact physician (PCP)",
+    "viêm túi mật cấp tính không biến chứng": "acute pancreatitis, unspecified",
+    "   - gọi cho bác sĩ chăm sóc chính (PCP)": "Primary Care Physician",
+    "viêm túi mật": "Mumps",
+    "sử dụng ciproflagyl trong lần nhập viện trước": "ciprofloxacin",
+    "đau tại thời điểm xuất viện khỏi lần nhập viện trước, được kiểm soát trung bình bằng percocet": "post-discharge pain on discharge, controlled with oxycodone",
+    "tiểu đường loại 1 đái tháo đường": "type 1 diabetes mellitus",
+    "nhiễm trùng đường tiết niệu (UTIs)": "urinary tract infections",
+    "viêm bể thận": "pyelonephritis",
+    "viêm phế quản": "pneumonia",
+    "ertapenem": "ertapenem",
+    "Tiểu đường loại 1 đái tháo đường": "Type 1 Diabetes Mellitus",
+    "Nhiễm trùng đường tiết niệu (UTIs)": "Urinary tract infection (UTI)",
+    "phẫu thuật cắt bỏ tuyến giáp toàn bộ": "total thyroidectomy",
+    "FNA của một nốt sần tuyến giáp phải có cấu trúc vi nang": "fine-needle aspiration of a thyroid nodule must have cellular structure",
+    "tâm thần phân liệt": "schizotypal personality disorder",
+    "cắt bỏ thận trái do ung thư biểu mô tế bào thận": "radical nephrectomy for renal cell carcinoma",
+    "cắt tuyến giáp với Dr. do ung thư biểu mô tuyến giật nhú": "thyroidectomy with Dr. due to papillary thyroid carcinoma",
+    "cắt tuyến giáp": "thyroidectomy",
+    "ung thư biểu mô tuyến giật nhú": "papillary thyroid carcinoma biopsy",
+    "khối ở chỗ uốn gan": "focal hepatomegaly",
+    "ung thư biểu mô tế bào thận": "renal cell carcinoma",
+    "Cắt bỏ thận trái do ung thư biểu mô tế bào thận": "Renal Parenchymal Carcinoma of the Left Kidney Surgical Removal",
+    "Cắt tuyến giáp với Dr. do ung thư biểu mô tuyến giật nhú": "Thyroidectomy with Dr. due to papillary thyroid carcinoma",
+    "Cắt tuyến giáp": "Thyroidectomy",
+    "ung thư biểu mô tuyến trên sinh thiết": "Papillary carcinoma biopsy",
+    "acetaminophen": "acetaminophen",
+    "tăng bilirubin máu": "increased serum bilirubin",
+    "bảng xét nghiệm viêm gan virus là âm tính": "viral hepatitis serology is negative",
+    "ferritin là bình thường": "ferritin is normal",
+    "ceruloplasmin vẫn đang chờ kết quả": "ceruloplasmin is pending",
+    "superior mesenteric artery (SMA) dilatation": "dilation of superior mesenteric artery (SMA)",
+    "tống ra một viên sỏi mật": "stone in the gallbladder",
+    "bệnh tim mạch do xơ vữa động mạch sau CABG": "coronary artery bypass graft",
+    "tăng huyết áp phổi": "pulmonary hypertension",
+    "CABG": "coronary artery bypass graft",
+    "lasix (tăng liều gần đây)": "furosemide (increased dose recently)",
+    "suy tim sung huyết cấp": "acute congestive heart failure",
+    "tăng liều lasix": "furosemide (increased dose)",
+    "Tăng lipid máu": "Hyperlipidemia",
+    "Tăng huyết áp phổi": "Pulmonary hypertension",
+    "Suy tim sung huyết cấp": "Acute congestive heart failure",
+    "tăng bilirubin": "increased bilirubin",
+    "ercp (nội soi mật tụy ngược dòng)": "ERCP (endoscopic retrograde cholangiopancreatography)",
+    "nhúm tá tràng lớn": "large colonic polyp",
+    "gợi ý về một khối khối u lân cận": "suggests a nearby mass tumor",
+    "một chỗ hẹp đơn lẻ được thấy, dài 7 mm ở một phần ba dưới của ống mật chủ": "a single stenosis seen measuring 7 mm at the lower third of the main pancreatic duct",
+    "ERCP bởi Bác sĩ": "ERCP by Doctor",
+    "sinh thiết": "biopsy",
+    "u ác của đầu tuỵ mới được chẩn đoán": "newly diagnosed pancreatic head cancer",
+    "một khối u có nguồn gốc từ đường mật tụy": "a tumor arising from the pancreatit duct",
+    "Sinh thiết": "Biopsy",
+    "tăng lipid máu, không đặc hiệu": "Hyperlipidemia unspecified",
+    "bệnh phổi tắc nghẽn mạn tính, không xác định": "Chronic obstructive pulmonary disease unspecified",
+    "hội chứng mạch vành cấp": "Acute coronary syndrome",
+    "aspirin 81mg (asa81)": "Aspirin 81 mg",
+    "clopidogrel": "Clopidogrel",
+    "clopidogrel do Đột quỵ gần đây": "Clopidogrel for recent stroke",
+    "metoprolol succinate 100mg daily (tăng liều)": "Metoprolol succinate 100 mg/day (increased dose)",
+    "lasix 40mg daily (tăng liều)": "Furosemide 40 mg/day (increased dose)",
+    "atorvastatin 80mg daily (bắt đầu)": "Atorvastatin 80 mg/day (initiated)",
+    "lisinopril 2.5mg daily (bắt đầu)": "Lisinopril 2.5 mg/day (initiated)",
+    "ranexa 500mg daily (tiếp tục)": "Ranolazine 500 mg/day (continued)",
+    "Hội chứng mạch vành cấp": "Myocardial Infarction",
+    "cipro": "ciprofloxacin",
+    "bactrim": "trimethoprim-sulfamethoxazole",
+    "nhiễm khuẩn đường tiết niệu": "urinary tract infection",
+    "áp xe": "gangrene",
+    "bệnh động mạch vành": "coronary artery disease",
+    "đã từng âm tính thử nghiệm gắng sức": "previously negative exercise test",
+    "plavix": "clopidogrel",
+    "nitrates": "nitrate medications",
+    "đau ngực giảm sau khi dùng nitro và dilaudid 3mg": "chest pain reduced after nitroglycerin and dilaudid 3 mg",
+    "trầm cảm": "depression",
+    "ung thư vú": "breast cancer",
+    "ung thư phổi": "lung cancer",
+    "bàn chân vẹo bẩm sinh": "clubfoot",
+    "chấn thương gãy xương sườn trái": "fracture of the left rib",
+    "gãy 3 xương sườn 9, 10 và 11": "fractures of ribs 9, 10 and 11",
+    "xương sườn thứ 10 bị gãy vụn": "rib 10 fracture",
+    "suy thận mạn giai đoạn V do đái tháo đường và tăng huyết áp": "chronic kidney disease stage V associated with diabetes mellitus and hypertension",
+    "u ác của tuyến tiền liệt": "prostate cancer",
+    "phẫu thuật cắt bỏ u dây thần kinh số VIII": "ablation of eighth cranial nerve tumor",
+    "đặt shunt động tĩnh mạch (AVF) ở tay phải (RUE AVF)": "right upper extremity arteriovenous fistula placement",
+    "sinh thiết tuyến tiền liệt": "prostate biopsy",
+    "Suy thận mạn giai đoạn V do đái tháo đường và tăng huyết áp": "Diabetic nephropathy with hypertension leading to stage V chronic kidney disease",
+    "Phẫu thuật cắt bỏ u dây thần kinh số VIII": "Vestibulocochlear nerve excision",
+    "Đặt shunt động tĩnh mạch (AVF) ở tay phải (RUE AVF)": "Right Upper Extremity Arteriovenous Fistula (RUE AVF)",
+    "Sinh thiết tuyến tiền liệt": "Prostate biopsy",
+    "nhập viện tại bệnh viện tuyến dưới": "hospitalization at lower-level hospital",
+    "hở van hai lá nặng": "severe mitral valve insufficiency",
+    "dùng lợi tiểu": "use of diuretics",
+    "Dùng lợi tiểu": "Diuretic use",
+    "đái tháo đường type II": "type 2 diabetes mellitus",
+    "bệnh động mạch vành sau phẫu thuật bắc cầu nối động mạch vành": "post-myocardial infarction coronary artery bypass graft (CABG)",
+    "bệnh mạch máu ngoại biên": "peripheral vascular disease",
+    "ung thư biểu mô tế bào vảy xâm nhập của dương vậtbiệt hóa kém, sau cắt bao quy đầu với bờ diện cắt dương tính.": "squamous cell carcinoma of the penis with poor differentiation, following circumcision with positive circumferential resection margin",
+    "phẫu thuật bắc cầu nối động mạch vành": "coronary artery bypass graft (CABG)",
+    "phẫu thuật cắt bao quy đầu": "circumcision",
+    "Đái tháo đường type II": "Type 2 Diabetes Mellitus",
+    "Ngưng thở khi ngủ do tắc nghẽn": "Obstructive Sleep Apnea",
+    "Ung thư biểu mô tế bào vảy xâm nhập của dương vậtbiệt hóa kém, sau cắt bao quy đầu với bờ diện cắt dương tính.": "Penile Squamous Cell Carcinoma with Poor Differentiation, Post-Congenital Cyst With Positive Margin",
+    "bệnh lý thần kinh ngoại biên": "neurological peripheral disease",
+    "bệnh ba thân động mạch vành nghiêm trọng": "severe three-vessel coronary artery disease",
+    "chụp động mạch vành can thiệp": "coronary angiography intervention",
+    "can thiệp mạch vành qua da": "percutaneous coronary intervention",
+    "đặt stent phủ thuốc (DES)": "drug-eluting stent",
+    "Chụp động mạch vành can thiệp": "Coronary angioplasty",
+    "Can thiệp mạch vành qua da": "Transmyocardial Revascularization",
+    "uống nhiều rượu": "excessive alcohol consumption",
+    "hút cần sa": "cannabis use",
+    "phẫu thuật cắt cụt chân trái bên trên gối và cắt cụt chân phải bên dưới gối": "amputation of the left thigh above the knee and right leg below the knee",
+    "biến chứng thuyên tắc phổi hai bên": "congestive pulmonary edema bilateral",
+    "nhiễm trùng chi dưới bên phải do Enterococcus kháng vancomycin": "bacteremia with vancomycin-resistant enterococci, right lower extremity",
+    "điều trị": "treatment",
+    "dùng kháng sinh tĩnh mạch": "intravenous antibiotics",
+    "có ý định điều trị và lắp chân giả": "intention to treat and fit prosthesis",
+    "Phẫu thuật cắt cụt chân trái bên trên gối  và cắt cụt chân phải bên dưới gối": "Above-knee amputation of left leg and below-knee amputation of right leg",
+    "Điều trị": "Treatment",
+    "Dùng kháng sinh tĩnh mạch": "IV Antibiotic Therapy",
+    "Có ý định điều trị và lắp chân giả": "Intention of Treatment and Prosthetic Limb Placement",
+    "đái tháo đường típ 1": "type 1 diabetes mellitus",
+    "viêm thần kinh ngoại biên": "peripheral neuropathy",
+    "viêm gan virus C và B": "hepatitis C and B viruses",
+    "tăng áp động mạch phổi mức độ trung bình": "mild pulmonary hypertension",
+    "phẫu thuật thay toàn bộ khớp háng phải": "total hip replacement on the right side",
+    "methadonekéo dài": "long-acting methadone",
+    "lasixđã dừng cách vài tuần": "furosemide discontinued several weeks ago",
+    "loét 2 bàn chân": "stage II foot ulcer",
+    "Loét bàn chân nhiễm trùng": "foot ulcer with infection",
+    "Đái tháo đường típ 1": "Type 1 Diabetes Mellitus",
+    "Viêm gan virus C và B": "Hepatitis C and B viruses",
+    "Tăng áp động mạch phổi mức độ trung bình": "Moderate pulmonary hypertension",
+    "Phẫu thuật thay toàn bộ khớp háng phải": "Total Hip Replacement Surgery",
+    "Loét 2 bàn chân": "Plantar Ulcer",
+    "octreotide": "octreotide",
+    "flagyl": "metronidazole",
+    "nhiễm Clostridioides difficile": "Clostridioides difficile infection",
+    "nhiễm trùng vết mổ": "wound infection",
+    "cố định ống dẫn bằng băng dính": "adhesive closure",
+    "viêm nội tâm mạc": "endocarditis",
+    "rối loạn chức năng tâm thất phải": "right-sided heart failure",
+    "suy thận mạn giai V": "stage V chronic kidney disease",
+    "gắp thận thất bại": "failed nephrectomy",
+    "phẫu thuật thay van hai lá cơ học": "mechanical valve replacement",
+    "coumadin 3.0 mg /ngày": "warfarin 3.0 mg/day",
+    "Viêm nội tâm mạc": "Endothelialitis",
+    "Suy thận mạn giai V": "Chronic kidney disease V",
+    "p thận thất bại": "renal failure",
+    "Phẫu thuật thay van hai lá cơ học": "Hemiventricular Mechanical Valve Replacement",
+    "nhiễm trùng đường tiết niệu kháng thuốc": "urinary tract infection resistant to antibiotics",
+    "giãn đại tràng": "colorectal dilatation",
+    "Nhiễm trùng đường tiết niệu kháng thuốc": "Antibiotic-resistant urinary tract infection",
+    "i đại tràng": "ileocolon",
+    "ung thư vú di căn": "breast cancer metastatic",
+    "tràn dịch màng phổi trái tái phát": "recurrent pleural effusion on the left side",
+    "ung thư di căn theo đường bạch huyết ở hai phổi": "pulmonary hematogenous metastasis",
+    "dẫn lưu dịch màng tim": "obstruction of pericardial fluid flow",
+    "talc": "talc",
+    "Ung thư vú di căn": "Breast cancer metastasis",
+    "ung thư vú di căn ER+/HER2−": "breast cancer with residual disease estrogen receptor positive / human epidermal growth factor receptor 2 negative",
+    "taxol": "paclitaxel",
+    "fulvestrant": "fulvestrant",
+    "Ung thư vú di căn ER+/HER2−": "Breast cancer, estrogen receptor positive, HER2 negative",
+    "viêm tủy xương mãn tính": "chronic osteomyelitis",
+    "bàng quang thần kinh": "neurogenic bladder",
+    "liệt hai chi dưới": "paraplegia",
+    "loét tì đè giai đoạn IV mãn tính": "stage IV stenosing tenosynovitis",
+    "điều trị bằng kháng sinh vancozosynbactrim": "trimethoprim-sulfamethoxazole (Bactrim)",
+    "vancozosyn": "vancomycin",
+    "zosyn": "sulfamethoxazole",
+    "hosyn": "cefepime",
+    "điều trị bằng kháng sinh cefepim và vancomycin truyền tĩnh mạch": "cefepime and vancomycin infusion",
+    "điều trị bằng kháng sinh  vancozosynbactrim": "trimethoprim-sulfamethoxazole",
+    " 0.9 %\n- Kháng sinh Cefepim và Vancomycin truyền tĩnh mạch": "Cefepime and vancomycin intravenously",
+    "viêm tủy xương": "osteomyelitis",
+    "biến chứng liệt hai chi dưới": "paraplegia",
+    "đa u tuỷ xương": "multiple myeloma",
+    "biểu hiện không biệt định nghiêm trọng": "unspecified serious symptom",
+    "phẫu thuật nội soi cắt bỏ tuyến tiền liệt bên trái": "transurethral resection of the left prostate",
+    " âu, không biệt định nghiêm trọng": "severe atypical",
+    "phẫu thuật nội soi cắt bỏ tuyến tiền liệt  bên trái": "Left transurethral resection of the prostate",
+    "u ác của đại tràng": "colon cancer",
+    "nhồi máu cũ nhỏ ở vỏ não đỉnh trái": "old infarct of the left parietal lobe",
+    "Laxis 20mg tiêm tĩnh mạch": "Laxis 20 mg intravenous",
+    "Natriclori 0.9 % tĩnh mạch": "NaCl 0.9% intravenous",
+    "U ác của đại tràng": "Colon cancer",
+    "Natriclori 0.9 %  tĩnh mạch": "0.9% Normal Saline Intravenous Solution",
+    "ngoại tâm thu nhĩ và ngoại tâm thu thất xuất hiện thường xuyên": "atrial and ventricular extrasystoles",
+    "xơ gan": "fibrosis of liver",
+    "thắt chặt ngực": "angina pectoris",
+    "kéo dài 20 giây": "lasted 20 seconds",
+    "khởi phát lúc 17 giờ": "onset at 17:00",
+    "cảm giáckhó chịu vùng ngực": "chest discomfort",
+    "khó chịu vùng ngực khi đến tầng": "chest pain on going up the stairs",
+    "khởi phát": "onset",
+    "buồn nôn": "nausea",
+    "choáng váng": "dizziness",
+    "cơn ngất xỉu": "syncope",
+    "não": "brain",
+    "đặc hiệu trong khi thủ thuật": "reaction during procedure",
+    "tăng lên 101.8 trước thủ thuật": "rise to 101.8 before procedure",
+    "viêm gan": "Gastroenteritis",
+    "Tăng lên 101.8 trước thủ thuật": "Preoperative increase of 101.8",
+    "Tăng lên 101.8": "101.8",
+    "tự tử": "suicide",
+    "lú lẫn": "confusion",
+    "Ảo thanh (AH)": "phantom voice",
+    "diễn ra liên tục": "occurring continuously",
+    "ảo giác thị giác": "visual hallucination",
+    "rối loạn thị giác": "visual disturbance",
+    "các băng nhóm oligoclonal đang chờ kết quả": "oligoclonal bands pending results",
+    "Bệnh đa xơ cứng theo ý kiến của bác sĩ thần kinh": "neurological multiple sclerosis",
+    "tưởng tượng về cái chết mãn tính kể từ khi ly hôn": "chronic delusion of death following divorce",
+    "Lú lẫn": "Dementia",
+    "Ảo giác": "Aphantasia",
+    "Nốt tuyến giáp thùy trái": "Thyroid nodule, right lobe",
+    "bactrim (do bác sĩ chăm sóc chính kê đơn)": "Bactrim (prescribed by primary care physician)",
+    "doxycycline (do bác sĩ chăm sóc chính kê đơn)": "doxycycline",
+    "Suy giảm miễn dịch": "Immune deficiency",
+    "Bệnh phổi kẽ": "Pulmonary interstitial disease",
+    "thành bên": "side",
+    "đến rồi đi": "no longer relevant",
+    "không liên quan đến gắng sức": "not related to exertion",
+    "hẹp 60% đoạn gần động mạch liên thất trước trái": "stenosis of 60% proximal segment of left anterior descending coronary artery",
+    "Bệnh động mạch vành mạn tính có thiếu máu cơ tim": "Chronic coronary artery disease with myocardial ischemia",
+    "hẹp 60% đoạn gần động mạch liên thất": "60% Stenosis of the near mitral valve segment",
+    "đặc hiệu": "sign",
+    "xuất huyết nội sọ không": "intracranial hemorrhage",
+    "thuốc": "medication",
+    "tĩnh mạch chủ trên (SVC)": "superior vena cava",
+    "tắc mạch huyết khối tĩnh mạch chủ dưới (IVC)": "inferior vena cava obstruction",
+    "Tắc mạch huyết khối tĩnh mạch chủ dưới (IVC)": "Deep vein thrombosis of the inferior vena cava",
+    "đỉnh": "peak",
+    "mạn tính": "chronic",
+    "lún đầu dưới": "subdural hygroma",
+    "rối loạn dáng đi": "ataxia",
+    "gãy cổ xương đùi phải": "fracture of the femoral neck on the right",
+    "Rối loạn dáng đi": "Ataxia",
+    "đau khi sờ nắn vùng mổ": "pain on palpation of operated site",
+    "động - tĩnh mạch đùi phải": "right femoral vein",
+    "cắt đại tràng": "colectomy",
+    "Cắt đại tràng": "Colon resection",
+    "lo ngại viêm túi mật cấp": "acute purulent cholecystitis",
+    "vị trí không xác định": "position unspecified",
+    "3°C": "3 degrees Celsius",
+    "PICC": "Peripherally Inserted Central Catheter",
+    "sốt 38": "fever 38",
+    "Nhiễm khuẩn huyết do tụ cầu vàng nhạy cảm methicillin": "Staphylococcus aureus bacteremia sensitive to methicillin",
+    "Nhiễm khuẩn huyết": "Septicemia",
+    "Được theo dõi định kỳ bằng  siêu âm Doppler động mạchcho": "Regular Doppler arterial ultrasound monitoring",
+    "Ảo thanh": "Auditory hallucination",
+    "suy nghĩ": "Thought disorder",
+    "Ảo giác do rượu": "Alcohol-induced delirium",
+    "rối loạn cảm xúc": "Emotional disturbance",
+    "Rối loạn cảm xúc": "Emotion Disorder",
+    "vicodin": "vicodin",
+    "tĩnh mạch chủ trên": "superior vena cava",
+    "tắc mạch huyết khối tĩnh mạch chủ dưới": "deep vein thrombosis of the inferior vena cava",
+    "Tắc mạch huyết khối tĩnh mạch chủ dưới": "Deep vein thrombosis",
+    "vìviêm tụy": "pyelitis",
+    "bỏ lỡ": "missed",
+    "ảo giác": "hallucination",
+    "prograf": "parrax",
+    "gián đoạn giữa": "",
+    "rosuvastatin": "rosuvastatin",
+    "Rosuvastatin": "Rosuvastatin",
+    "nhịp tim nhanh": "tach",
+    "viêm dạ dày ruột": "Gastroenteritis",
+    "xơ vữa mảng loét": "atherosclerotic plaque ulcer",
+    "hơi vụng về": "ataxia",
+    "bệnh lý rộng": "wide syndrome",
+    "tiểu tiện ra sàn": "incontinence of urine to bed",
+    "nhập viện vì ngất xỉu": "hospitalization for syncope",
+    "chấn thương đầu gần đây": "recent head injury",
+    "Hơi vụng về": "Gait disturbance",
+    "Nhập viện vì ngất xỉu": "Hospitalization for Syncope",
+    "Nhập viện": "Hospitalization",
+    "ngất xỉu": "Syncope",
+    "điều trị bằng azithromycin": "azithromycin therapy",
+    "viêm phổi thuỳ": "pneumonia of lobe",
+    "ceftazidime trong": "ceftriaxone",
+    "tuyến thượng thận phải": "right adrenal gland",
+    "không đặc hiệu chụp x-quang": "unspecific X-ray examination",
+    "điều trị bằng vancomycin trong": "vancomycin therapy",
+    "Tái phát u ác trực tràng": "Recurrent adenocarcinoma of the colon",
+    "điều trị vancomycin trong": "vancomycin therapy",
+    "kéo dài đến sau": "",
+    "thiếu máu cơ tim cục bộ": "myocardial infarction",
+    "tỉnh chậm": "confused state",
+    "phản xạ kém": "reduced reflexes",
+    "bị tai biến mạch máu não": "cerebrovascular accident (CVA)",
+    "nhận định về nhiễm trùng nhiễm trùng răng miệng gần đây": "recent dental infection diagnosis",
+    "kháng sinh cho nhiễm trùng nhiễm trùng răng miệng gần đây": "recent oral infection antibiotics",
+    "trào ngược": "reflux",
+    "Trào ngược": "Gastric reflux",
+    "tiền sử": "history",
+    "đại tràng": "colon",
+    "bác sĩ PCP": "PCP physician",
+    "bệnh mãn tính": "chronic disease",
+    "tylenol cho đau": "Tylenol for pain",
+    "Bệnh túi thừa ở cả ruột non": "Steatorrhea of the small intestine",
+    "Tiền sử": "History",
+    "Bác sĩ PCP": "Primary Care Physician",
+    "Bệnh mãn tính": "Chronic disease",
+    "được kiểm soát trung bình bằng percocet": "controlled by oxycodone",
+    "tiếp tục đau tại thời điểm xuất viện khỏi lần nhập viện trước": "pain persists at discharge from previous admission",
+    "Tiếp tục đau tại thời điểm xuất viện khỏi lần nhập viện trước": "Post-discharge continuing pain",
+    "nhiễm trùng đường tiết niệu": "urinary tract infection",
+    "Nhiễm trùng đường tiết niệu": "Urinary tract infection",
+    "sinh thiết dương tính với ung thư biểu mô tuyến": "positive sputum for malignant epithelial tissue",
+    "lasix": "Lasix",
+    "40 mid RCA": "Mid-RCA 40",
+    "áp lực nạp tăng": "increased preload",
+    "graft SVG bị tắc": "Graft stenosis vein occlusion",
+    "graft lima ổn định": "graft viability",
+    "áp lực tĩnh mạch bít": "venous stasis",
+    "áp lực tâm thu phổi ở": "pulmonary systolic pressure",
+    "động mạch vành trái bình thường": "Left Normal Coronary Artery",
+    "bệnh động mạch vành phải nặng hơn với 60 RPL": "Severe right coronary artery disease with 60% stenosis",
+    "Suy tim": "Heart failure",
+    "Động mạch vành trái bình thường": "Left Normal Coronary Artery",
+    "Bệnh động mạch vành phải nặng hơn với 60 RPL": "Severe right coronary artery disease with 60% stenosis",
+    "Được theo dõi định kỳ bằng  siêu âm Doppler động": "Regular monitoring by Doppler ultrasound",
+    "hẹp ống sống": "stenosis of canal",
+    "gian đoạn giữa": "intermediate phase",
+    "weak": "weak",
+    "aspirin": "aspirin",
+    "nhẹ nhõm": "slight",
+    "morphine": "morphine",
+    "dilaudid": "dilaudid",
+    "bụng phải": "abdominal pain",
+    "diltiazem": "diltiazem",
+    "metoprolol": "metoprolol",
+    "va phải cánh tay phải": "right upper extremity",
+    "không xác định": "",
+    "tăng liều aspirin 81mg": "increased dose of aspirin 81 mg",
+    "tăng liều lasix 40mg daily": "increased dose of furosemide 40 mg/day",
+    "tiếp tục ranexa 500mg daily": "continue ranolazine 500 mg/day",
+    "bắt đầu atorvastatin 80mg daily": "start atorvastatin 80 mg/day",
+    "tiếp tục lisinopril 2.5mg daily": "continue lisinopril 2.5 mg/day",
+    "tăng liều metoprolol succinate 100mg daily": "increased dose of metoprolol succinate 100 mg/day",
+    "NV": "Nausea",
+    "VB": "Vomiting",
+    "LLQ": "Lower Left Quadrant",
+    "CPSOB": "Chronic Pelvic Pain Syndrome of Unknown Origin",
+    "đại tiện": "Dyschezia",
+    "nước tiểu": "Hematuria",
+    "đau liên tục": "Chronic Abdominal Pain",
+    "đau tiến triển": "Progressive Abdominal Pain",
+    "máu trong phân": "Melena",
+    "lan tỏa ra lưng": "Back Dissemination",
+    "lo ngại về áp xe": "Concern for Bedsores",
+    "lan vào sườn trái": "Involvement of the Left Costal Margin",
+    "khí hư bất thường": "Abnormal Vaginal Discharge",
+    "thay đổi cân nặng": "Weight Changes",
+    "đau đớn khi đi tiểu": "Dysuria",
+    "iv morphine and toradol": "IV Morphine and Toradol",
+    "một số khó chịu khi đi tiểu": "Some Dysuria",
+    "Đau tiến triển": "Progressive pain",
+    "Lo ngại về áp xe": "Fret about Bedsores",
+    "morphine and toradol": "morphine and toradol (premixed injection)",
+    "ativan": "ativan",
+    "lovenox lúc 0100": "",
+    "điều trị bằng aspirin": "aspirin therapy",
+    "nitroglycerin dạng bôi/dán lên da": "nitroglycerin topical",
+    "tử vong": "death",
+    "rối loạn lưỡng cực": "bipolar disorder",
+    "Rối loạn lưỡng cực": "Bipolar Disorder",
+    "10": "",
+    "11": "",
+    "nhảy skateboard": "",
+    "gãy 3 xương sườn 9": "fracture of the third rib",
+    "suy thận mạn giai đoạn V do đái tháo đường": "chronic kidney disease stage V due to diabetes",
+    "Suy thận mạn giai đoạn V do đái tháo đường": "Stage V Chronic Kidney Disease due to Diabetes",
+    "Suy thận mạn giai đoạn V": "Stage V Chronic Kidney Disease",
+    "thời gian vào viện": "length of stay",
+    "thở không xâm nhập BiPAP": "Bi-level positive airway pressure ventilation",
+    "sau cắt bao quy đầu với bờ diện cắt dương tính": "Post-circumcision with positive margin of incision",
+    "ung thư biểu mô tế bào vảy xâm nhập của dương vậtbiệt hóa kém": "Vulvar squamous cell carcinoma, poorly differentiated",
+    "Ung thư biểu mô tế bào vảy xâm nhập của dương vậtbiệt hóa kém": "Penile Squamous Cell Carcinoma with Poor Differentiation",
+    "rối loạn chức năng thất trái": "arrhythmia",
+    "giảm chức năng tâm thu thất trái nghiêm trọng": "severe sinus bradycardia",
+    "chỉnh sửa chân giả": "prosthetic limb",
+    "kháng sinh tĩnh mạch": "intravenous antibiotics",
+    "thuyên tắc phổi hai bên": "pulmonary embolism",
+    "cắt cụt chân phải bên dưới gối": "amputation of the right leg below the knee",
+    "nhiễm trùng chi dưới bên phải": "right lower quadrant infection",
+    "viêm gan virus C": "hepatitis C virus",
+    "Lasix": "Furosemide",
+    "Viêm gan virus C": "Hepatitis C virus",
+    "PICC được chuyển sang LUE": "Change from PICC to LUE",
+    "ghép thận thất bại": "renal transplantation failure",
+    "bệnh mạn tính": "chronic disease",
+    "đại tràng giãn": "colonic dilatation",
+    "Bệnh mạn tính": "Chronic disease",
+    "compazine": "chlorpromazine",
+    "lorazepam": "lorazepam",
+    "alevenhưng": "",
+    "morphineoral": "morphine oral",
+    "mắc bệnh mãn tính": "chronic disease",
+    "Các bệnh mãn tính": "Chronic diseases",
+    "mạch nhanh": "tach",
+    "đo cvp là 6": "cvp level 6",
+    "viêm tuỷ xương": "osteomyelitis",
+    "nước tiểu có cặn": "dysuria",
+    "số đo svo2 là 82": "sv02 reading is 82%",
+    "nhiễm trùng huyết": "sepsis",
+    "đặt lưu sonde tiểu": "catheterization of the bladder",
+    "tim nhịp nhanh đều": "tachycardia with regular rhythm",
+    "kháng sinh Cefepim": "cefepime",
+    "Vancomycin truyền tĩnh mạch": "vancomycin intravenously",
+    "nhiễm khuẩn đường tiết niệu tái phát": "recurrent urinary tract infection",
+    "điều trị truyền dịch 4000 ml NS 0.9%": "intravenous fluid therapy of 4000 ml normal saline at 0.9%",
+    "chỉ số marker viêm của anh ấy đã có xu hướng tăng": "inflammatory markers have increased",
+    "Mạch nhanh": "Tachycardia",
+    "Tim nhịp nhanh đều": "Tachycardia regular rhythm",
+    "Kháng sinh Cefepim": "Cefepime",
+    "không biệt định nghiêm trọng": "unspecified serious",
+    "- atorvastatin 80mg daily": "Atorvastatin 80mg daily",
+    "- lisinopril 2.5mg daily": "lisinopril 2.5mg/day",
+    "- metoprolol succinate 100mg daily": "metoprolol succinate 100mg/day",
+    "bệnh động mạch vành sau can thiệp bắc cầu nối": "coronary artery bypass grafting after myocardial infarction",
+    "Dùngmethadonekéo dài": "Methadone extended-release",
+    "Điều trị: \n- Truyền dịch : 4000 ml NS 0.9": "IV Fluids: 4000 mL NS 0.9%",
+    "senna 8.6 mg po bid": "senna 8.6 mg orally twice daily",
+    "guaifenesin ml po q6h": "guaifenesin ml orally every 6 hours as needed",
+    "aspirin 81 mg po daily": "aspirin 81 mg orally daily",
+    "clonazepam 0.5 mg po qam": "clonazepam 0.5 mg orally before morning meal",
+    "clonazepam 1.5 mg po qhs": "clonazepam 1.5 mg orally at bedtime",
+    "amlodipine 10 mg po daily": "amlodipine 10 mg orally daily",
+    "pravastatin 40 mg po daily": "pravastatin 40 mg orally daily",
+    "docusate sodium 100 mg po bid": "docusate sodium 100 mg orally twice daily",
+    "nystatin oral suspension 5 ml po qid": "nystatin oral suspension 5 ml orally four times daily",
+    "metoprolol succinate xl 50 mg po daily": "metoprolol succinate extended-release 50 mg orally daily",
+    "senna 8.6 mg po bid:prn": "senna 8.6 mg oral twice daily as needed",
+    "guaifenesin ml po q6h:prn": "guaifenesin mg po prn q6h",
+    "clonazepam 0.5 mg po qam:prn": "clonazepam 0.5 mg oral as needed for prn",
+    "nystatin oral suspension 5 ml po qid:prn": "nystatin oral suspension 5 ml po qid:prn",
+    "suy thận mạn giai đoạn 3": "chronic kidney disease stage 3",
+    "bệnh tim thiếu máu cục bộ": "ischemic heart disease",
+    "furosemide 40 mg po daily": "furosemide 40 mg orally daily",
+    "atorvastatin 20 mg po daily": "atorvastatin 20 mg orally daily",
+    "kali clorua 600 mg po daily": "potassium chloride 600 mg orally daily",
+    "insulin glargine 10 units sc qhs": "insulin glargine 10 units subcutaneously every evening",
+    "đái tháo đường typ 2 kiểm soát kém": "poorly controlled type 2 diabetes mellitus",
+    "đái tháo đường typ 2": "type 2 diabetes mellitus",
+    "acetaminophen 325-650 mg po q6h": "acetaminophen 325-650 mg oral every 6 hours",
+    "hội chứng não gan": "hepatic encephalopathy",
+    "tử cung": "uterus",
+    "buồng trứng": "ovary",
+    "u ác trực tràng": "malignant neoplasm of rectum",
+    "khối u trực tràng": "rectal tumor",
+    "viêm": "inflammation",
+    "Chụp động mạch vành": "Coronary angiography",
+    "bệnh động mạch vành mạn tính có thiếu máu cơ tim": "chronic coronary artery disease with angina",
+    "thiếu máu": "anemia",
+    "xơ gan mất bù có tăng áp lực tĩnh mạch cửa": "compensated cirrhosis with portal hypertension",
+    "bóc tách động mạch chủ Stanford loại B": "Stanford type B aortic dissection",
+    "truyền dịch yếu tố IX đậm đặc": "concentrated factor IX infusion",
+    "Viêm": "inflammation",
+    "Truyền dịch yếu tố IX đậm đặc": "concentrated factor IX infusion",
+    "viêm mô tế bào": "cellular inflammation",
+    "herpes simplex": "herpes simplex",
+    "bệnh thủy đậu/zona": "varicella/zoster",
+    "bệnh phổi kẽ do sử dụng corticoid liều cao kéo dài": "pulmonary fibrosis due to long-term high-dose corticosteroid use",
+    "Bệnh thủy đậu/Zona": "",
+    "nhồi máu": "myocardial infarction",
+    "Herpes simplex": "herpes simplex",
+    "hen": "hen",
+    "hạ huyết áp": "hypotension",
+    "nhiễm trùng": "infection",
+    "suyễn": "asthma",
+    "prednisone 40 mg": "prednisone 40 mg",
+    "tăng huyết áp vô căn": "essential hypertension",
+    "đau": "pain",
+    "Hạ huyết áp": "hypertension",
+    "loét": "ulcer",
+    "dạ dày": "stomach",
+    "shortness of breath": "shortness of breath",
+    "acetaminophen 500mg": "acetaminophen 500mg",
+    "graft lima": "graft lima",
+    "sinh thiết chỉ thấy một u tuyến": "biopsy showing a tumor",
+    "dị ứng phấn hoa": "allergic rhinitis",
+    "được cho là do dị ứng theo mùa": "suspected seasonal allergic rhinitis",
+    "đánh giá chuyên khoa huyết học - ung bướu": "specialty hematology-cancer evaluation",
+    "ho đái tháo đường": "diabetes mellitus",
+    "thoát vị cạnh thực quản khá lớn": "large esophageal varices",
+    "thoái hóa nghiêm trọng của khớp bánh chè đùi phải": "severe degeneration of the meniscus of the right knee",
+    "kháng sinh cho nhiễm khuẩn đường tiết niệu": "antibiotics for urinary tract infections",
+    "rối loạn lo âu": "anxiety disorder",
+    "sinh thiết chỉ cho thấy một u tuyến": "thyroid nodule",
+    "u lympho không hodgkin tế bàoB lớn lan toả": "large B-cell non-Hodgkin lymphoma",
+    "Kháng sinh cho nhiễm khuẩn đường tiết niệu": "urinary tract infection antibiotics",
+    "U lympho không hodgkin tế bàoB lớn lan toả": "large B-cell lymphoma",
+    "biệt định nghiêm trọng": "severe classification",
+    "11 gây đụng dập một vùng nhu mô phổi nhỏ tại vị trí gãy": "pulmonary contusion",
+    "gây đụng dập một vùng nhu mô phổi nhỏ tại vị trí gãy": "pulmonary contusion"
+  },
+  "candidates": {
+    "bệnh tim mạch do xơ vữa động mạch||CHẨN_ĐOÁN": [
+      "I25.1"
+    ],
+    "Nốt tuyến giáp thùy trái||CHẨN_ĐOÁN": [
+      "E04.1"
+    ],
+    "xơ gan do rượu||CHẨN_ĐOÁN": [
+      "K70.0"
+    ],
+    "cảm giáckhó chịu vùng ngực||CHẨN_ĐOÁN": [
+      "R07"
+    ],
+    "u cơ trơn tử cung||CHẨN_ĐOÁN": [
+      "P20"
+    ],
+    "tưởng tượng về cái chết mãn tính kể từ khi ly hôn||CHẨN_ĐOÁN": [
+      "F22"
+    ],
+    "sỏi đoạn cuối ống mật chủ||CHẨN_ĐOÁN": [
+      "K56.3"
+    ],
+    "bệnh trào ngược dạ dày- thực quản||CHẨN_ĐOÁN": [
+      "K21"
+    ],
+    "tăng áp lực tĩnh mạch cửa||CHẨN_ĐOÁN": [
+      "K76.6"
+    ],
+    "phình động mạch chủ nhỏ||CHẨN_ĐOÁN": [
+      "B03"
+    ],
+    "viêm dạ dày||CHẨN_ĐOÁN": [
+      "K29"
+    ],
+    "bệnh gút không đặc hiệu||CHẨN_ĐOÁN": [
+      "M10.9"
+    ],
+    "tăng huyết áp||CHẨN_ĐOÁN": [
+      "I10"
+    ],
+    "tràn dịch màng phổi||CHẨN_ĐOÁN": [
+      "J93"
+    ],
+    "Bệnh đa xơ cứng theo ý kiến của bác sĩ thần kinh||CHẨN_ĐOÁN": [
+      "Y75"
+    ],
+    "viêm gan do men||CHẨN_ĐOÁN": [
+      "K70.1"
+    ],
+    "cơn ngất xỉu||CHẨN_ĐOÁN": [
+      "R55"
+    ],
+    "choáng váng||CHẨN_ĐOÁN": [
+      "R42"
+    ],
+    "tăng lipid máu||CHẨN_ĐOÁN": [],
+    "chóng mặt||CHẨN_ĐOÁN": [
+      "A88.1"
+    ],
+    "Tăng huyết áp||CHẨN_ĐOÁN": [
+      "I10"
+    ],
+    "nhồi máu||CHẨN_ĐOÁN": [
+      "I21"
+    ],
+    "kim nhỏ||THUỐC": [
+      "1360627"
+    ],
+    "metoprolol 25mg po bid||THUỐC": [
+      "866924"
+    ],
+    "iron||THUỐC": [
+      "198222"
+    ],
+    "viêm tuyến mồ hôi||CHẨN_ĐOÁN": [
+      "L74.0"
+    ],
+    "Bệnh phổi kẽ do sử dụng corticoid liều cao kéo dài||CHẨN_ĐOÁN": [
+      "J44"
+    ],
+    "viêm phế quản do viêm phổi mắc phải cộng đồng ở bệnh nhân phức tạp||CHẨN_ĐOÁN": [],
+    "omeprazole||THUỐC": [
+      "389175"
+    ],
+    "U Sacoit tổn thương chủ yếu tại tim||CHẨN_ĐOÁN": [
+      "I21"
+    ],
+    "Suy giảm miễn dịch do sử dụng corticoid kéo dài||CHẨN_ĐOÁN": [],
+    "Hội chứng kháng enzym tổng hợp protein||CHẨN_ĐOÁN": [
+      "E77.0"
+    ],
+    "aspirin 325mg x 1||THUỐC": [
+      "900470"
+    ],
+    "levofloxacin||THUỐC": [
+      "199884"
+    ],
+    "viêm||CHẨN_ĐOÁN": [
+      "H30"
+    ],
+    "Được theo dõi định kỳ bằng  siêu âm Doppler động mạch||THUỐC": [
+      "311056"
+    ],
+    "phentolamine||THUỐC": [],
+    "xuất huyết nội sọ không do chấn thương||CHẨN_ĐOÁN": [
+      "I62"
+    ],
+    "đặc hiệu||CHẨN_ĐOÁN": [
+      "R68"
+    ],
+    "hẹp động mạch cảnh||CHẨN_ĐOÁN": [
+      "I65.8"
+    ],
+    "Ung thư biểu mô tuyến đại tràng||CHẨN_ĐOÁN": [
+      "D01.0"
+    ],
+    "Nghẽn tắc||CHẨN_ĐOÁN": [
+      "H68"
+    ],
+    "liệu pháp lợi tiểu||THUỐC": [],
+    "doxycycline||THUỐC": [
+      "597521"
+    ],
+    "bệnh phổi tắc nghẽn mạn tính||CHẨN_ĐOÁN": [
+      "J44"
+    ],
+    "Đái tháo đường||CHẨN_ĐOÁN": [
+      "E12"
+    ],
+    "đánh giá thần kinh để tìm bệnh lý chất trắng||THUỐC": [
+      "2202969"
+    ],
+    "Rung nhĩ||CHẨN_ĐOÁN": [
+      "I48"
+    ],
+    "Thuyên tắc tĩnh mạch sâu chi dưới ở chân trái||CHẨN_ĐOÁN": [
+      "O87.1"
+    ],
+    "ung thư đại tràng||CHẨN_ĐOÁN": [],
+    "Viêm||CHẨN_ĐOÁN": [
+      "H30"
+    ],
+    "bệnh thận mạn||CHẨN_ĐOÁN": [
+      "N18"
+    ],
+    "các băng nhóm oligoclonal đang chờ kết quả||CHẨN_ĐOÁN": [],
+    "xơ gan mất bù||CHẨN_ĐOÁN": [
+      "K76.7"
+    ],
+    "bóc tách động mạch chủ loại B||CHẨN_ĐOÁN": [
+      "I72.5"
+    ],
+    "cổ trướng||CHẨN_ĐOÁN": [
+      "R18"
+    ],
+    "Tắc mạch huyết khối tĩnh mạch chủ dưới||CHẨN_ĐOÁN": [
+      "O22.3"
+    ],
+    "thuyên tắc mạch phổi||CHẨN_ĐOÁN": [
+      "I26"
+    ],
+    "béo phì||CHẨN_ĐOÁN": [
+      "E66"
+    ],
+    "nữ||CHẨN_ĐOÁN": [
+      "N97"
+    ],
+    "Khó khăn về thị lực gần||CHẨN_ĐOÁN": [
+      "L94.1"
+    ],
+    "atenolol||THUỐC": [
+      "197379"
+    ],
+    "NSAID||THUỐC": [
+      "389221"
+    ],
+    "hội chứng nghiện rượu||CHẨN_ĐOÁN": [
+      "F10"
+    ],
+    "Sinh thiết nội mạc tử cung gần đây||THUỐC": [],
+    "levophed||THUỐC": [],
+    "không đặc hiệu||CHẨN_ĐOÁN": [
+      "I88"
+    ],
+    "Cựu chiến binh Thế chiến II||CHẨN_ĐOÁN": [],
+    "khối máu tụ dưới màng cứng bán cấp hai bên||CHẨN_ĐOÁN": [
+      "N83.7"
+    ],
+    "suy tim||CHẨN_ĐOÁN": [
+      "I50"
+    ],
+    "Ung thư phổi không tế bào nhỏ||CHẨN_ĐOÁN": [
+      "A65"
+    ],
+    "xuất huyết dưới nhện||CHẨN_ĐOÁN": [
+      "I61"
+    ],
+    "bệnh lý chất trắng||CHẨN_ĐOÁN": [
+      "B36.2"
+    ],
+    "rối loạn thị giác||CHẨN_ĐOÁN": [
+      "H53"
+    ],
+    "tăng sản tuyến tiền liệt||CHẨN_ĐOÁN": [
+      "N40"
+    ],
+    "Rối loạn lipid máu||CHẨN_ĐOÁN": [],
+    "Rối loạn cảm xúc||CHẨN_ĐOÁN": [
+      "F92"
+    ],
+    "ung thư vú trái||CHẨN_ĐOÁN": [
+      "Q35"
+    ],
+    "xơ vữa động mạch||CHẨN_ĐOÁN": [
+      "I70"
+    ],
+    "gãy cổ xương đùi phải||CHẨN_ĐOÁN": [
+      "S12.8"
+    ],
+    "rung nhĩ kịch phát||CHẨN_ĐOÁN": [
+      "I48.0"
+    ],
+    "diễn ra liên tục||CHẨN_ĐOÁN": [
+      "Y36.8"
+    ],
+    "động - tĩnh mạch đùi phải||CHẨN_ĐOÁN": [
+      "I45.0"
+    ],
+    "Rối loạn dáng đi||CHẨN_ĐOÁN": [
+      "G11"
+    ],
+    "Ung thư đại tràng||CHẨN_ĐOÁN": [
+      "C18"
+    ],
+    "ảo giác thị giác||CHẨN_ĐOÁN": [
+      "R44.1"
+    ],
+    "Nhồi máu cơ tim||CHẨN_ĐOÁN": [
+      "I21"
+    ],
+    "propofol||THUỐC": [
+      "312674"
+    ],
+    "Ảo giác do rượu||CHẨN_ĐOÁN": [
+      "F05"
+    ],
+    "hội chứng turner||CHẨN_ĐOÁN": [
+      "Q96"
+    ],
+    "tách thành động mạch chủ||CHẨN_ĐOÁN": [
+      "I72"
+    ],
+    "aspirin 325mg hằng ngày||THUỐC": [
+      "212033"
+    ],
+    "liệt hai chân||CHẨN_ĐOÁN": [
+      "G82"
+    ],
+    "rối loạn cảm xúc lưỡng cực khác||CHẨN_ĐOÁN": [
+      "F38"
+    ],
+    "bệnh mạch máu||CHẨN_ĐOÁN": [
+      "I67"
+    ],
+    "lún đầu dưới||CHẨN_ĐOÁN": [
+      "I62.0"
+    ],
+    "Thuyên tắc phổi||CHẨN_ĐOÁN": [
+      "I26"
+    ],
+    "thai máy tốt||CHẨN_ĐOÁN": [
+      "R94.6"
+    ],
+    "seroquel||THUỐC": [
+      "221153"
+    ],
+    "Corticoid liều cao kéo dài||THUỐC": [
+      "1424910"
+    ],
+    "mạn tính||CHẨN_ĐOÁN": [
+      "J32"
+    ],
+    "u ác của tuyến tiền liệt||CHẨN_ĐOÁN": [
+      "N40"
+    ],
+    "tăng cholesterol máu đơn thuần||CHẨN_ĐOÁN": [
+      "B00"
+    ],
+    "Tăng huyết áp nguyên phát||CHẨN_ĐOÁN": [
+      "I10"
+    ],
+    "Ảo thanh||CHẨN_ĐOÁN": [
+      "R44.0"
+    ],
+    "nhiễm khuẩn đường tiết niệu||CHẨN_ĐOÁN": [
+      "O23"
+    ],
+    "đỉnh||CHẨN_ĐOÁN": [],
+    "vị trí không xác định||CHẨN_ĐOÁN": [
+      "O64.9"
+    ],
+    "nhiễm khuẩn huyết do tụ cầu vàng nhạy cảm methicillin||CHẨN_ĐOÁN": [
+      "L00"
+    ],
+    "lấy u di căn bán cầu não phải||THUỐC": [],
+    "suy nghĩ||CHẨN_ĐOÁN": [
+      "F42.0"
+    ],
+    "lo ngại viêm túi mật cấp||CHẨN_ĐOÁN": [
+      "J41"
+    ],
+    "Cắt đại tràng||THUỐC": [
+      "1795946"
+    ],
+    "lú lẫn||CHẨN_ĐOÁN": [],
+    "tĩnh mạch chủ trên||CHẨN_ĐOÁN": [
+      "Q26.1"
+    ],
+    "tự tử||CHẨN_ĐOÁN": [],
+    "Đái tháo đường típ 2||CHẨN_ĐOÁN": [
+      "E11"
+    ],
+    "viêm tụy||CHẨN_ĐOÁN": [
+      "K85"
+    ],
+    "Sa van hai lá||CHẨN_ĐOÁN": [],
+    "thuyên tắc phổi||CHẨN_ĐOÁN": [
+      "I26"
+    ],
+    "rung nhĩ||CHẨN_ĐOÁN": [
+      "I48"
+    ],
+    "sốt 38||CHẨN_ĐOÁN": [
+      "A25"
+    ],
+    "Thở oxy tại nhà||THUỐC": [
+      "835547"
+    ],
+    "allopurinol||THUỐC": [
+      "197319"
+    ],
+    "gleevec||THUỐC": [],
+    "coumadin||THUỐC": [
+      "855350"
+    ],
+    "PICC||CHẨN_ĐOÁN": [],
+    "Lo ngại về đào thải||CHẨN_ĐOÁN": [
+      "E28"
+    ],
+    "3°C||CHẨN_ĐOÁN": [
+      "U13"
+    ],
+    "eliquis||THUỐC": [
+      "1364435"
+    ],
+    "Bệnh thận đa nang||CHẨN_ĐOÁN": [
+      "Q61.3"
+    ],
+    "Bệnh thận mạn tính||CHẨN_ĐOÁN": [
+      "N18"
+    ],
+    "Suy tim dãn tâm thu giữ nguyên trương lực||CHẨN_ĐOÁN": [
+      "T86.2"
+    ],
+    "bactrim||THUỐC": [
+      "142118"
+    ],
+    "vicodin||THUỐC": [],
+    "albuterolipratropium nebulizer||THUỐC": [],
+    "thuốc giảm đau opioid||THUỐC": [],
+    "viêm túi mật thủng cấp tính||CHẨN_ĐOÁN": [
+      "I67.1"
+    ],
+    "Viêm loét đại tràng||CHẨN_ĐOÁN": [
+      "K51"
+    ],
+    "Bệnh gan do rượu||CHẨN_ĐOÁN": [
+      "K70"
+    ],
+    "azathioprine||THUỐC": [
+      "153129"
+    ],
+    "viêm dạ dày ruột do virus||CHẨN_ĐOÁN": [
+      "A08.0"
+    ],
+    "bất thường điện giải||CHẨN_ĐOÁN": [
+      "P74"
+    ],
+    "Insulin glargine||THUỐC": [
+      "311041"
+    ],
+    "hội chứng ruột kích thích||CHẨN_ĐOÁN": [
+      "K58"
+    ],
+    "Viêm thực quản độ C||CHẨN_ĐOÁN": [],
+    "dạ dày||CHẨN_ĐOÁN": [
+      "C16"
+    ],
+    "loét||CHẨN_ĐOÁN": [
+      "K25"
+    ],
+    "methylprednisolone 125mg iv||THUỐC": [
+      "1743704"
+    ],
+    "methadone||THUỐC": [
+      "864706"
+    ],
+    "cellcept||THUỐC": [
+      "328160"
+    ],
+    "nhịp tim nhanh||THUỐC": [
+      "197609"
+    ],
+    "hẹp van động mạch chủ nghiêm trọng||CHẨN_ĐOÁN": [
+      "I35.0"
+    ],
+    "Rosuvastatin||THUỐC": [
+      "2167557"
+    ],
+    "va phải cánh tay phải||CHẨN_ĐOÁN": [
+      "I45.0"
+    ],
+    "suy thận cấp||CHẨN_ĐOÁN": [
+      "S37.0"
+    ],
+    "shortness of breath||CHẨN_ĐOÁN": [],
+    "levofloxacin 750mg iv||THUỐC": [
+      "311296"
+    ],
+    "Isosorbide||THUỐC": [
+      "381056"
+    ],
+    "sốt||THUỐC": [
+      "1292826"
+    ],
+    "prograf||THUỐC": [],
+    "cắt cụt nhiều ngón chân phải||THUỐC": [],
+    "Carvedilol||THUỐC": [
+      "200032"
+    ],
+    "metoprolol||THUỐC": [
+      "866511"
+    ],
+    "bumetanide 2mg iv||THUỐC": [
+      "197419"
+    ],
+    "bụng phải||CHẨN_ĐOÁN": [
+      "R10"
+    ],
+    "tắc hẹp 80% động mạch thận trái L||CHẨN_ĐOÁN": [
+      "Q27.1"
+    ],
+    "xơ vữa mảng loét||CHẨN_ĐOÁN": [
+      "I25.1"
+    ],
+    "đái tháo đường||CHẨN_ĐOÁN": [
+      "E12"
+    ],
+    "ung thư biểu mô tuyến||CHẨN_ĐOÁN": [],
+    "vancomycin 1 gram||THUỐC": [
+      "313570"
+    ],
+    "ngất xỉu do phản ứng thần kinh mạch máu sau cơn ngất||CHẨN_ĐOÁN": [
+      "R55"
+    ],
+    "Torsemide||THUỐC": [
+      "198369"
+    ],
+    "diltiazem||THUỐC": [
+      "831054"
+    ],
+    "thực hiện siêu âm tim||THUỐC": [
+      "1043224"
+    ],
+    "chấn thương đầu gần đây||CHẨN_ĐOÁN": [],
+    "Khối sa âm đạo||CHẨN_ĐOÁN": [
+      "N81.5"
+    ],
+    "Đái tháo đường type 2||CHẨN_ĐOÁN": [
+      "E11"
+    ],
+    "Nhập viện vì ngất xỉu||CHẨN_ĐOÁN": [],
+    "tiểu tiện ra sàn||CHẨN_ĐOÁN": [
+      "R15"
+    ],
+    "morphine||THUỐC": [
+      "895014"
+    ],
+    "bệnh lý rộng||CHẨN_ĐOÁN": [
+      "P96.3"
+    ],
+    "40meq po k||THUỐC": [
+      "2728724"
+    ],
+    "chụp mạch máu thận||THUỐC": [
+      "310132"
+    ],
+    "Hơi vụng về||CHẨN_ĐOÁN": [
+      "R26"
+    ],
+    "lợi tiểu 600cc||THUỐC": [],
+    "dilaudid||THUỐC": [
+      "897696"
+    ],
+    "aspirin 325mg||THUỐC": [
+      "212033"
+    ],
+    "lasix||THUỐC": [
+      "310429"
+    ],
+    "combivent nebs x3 every 20 minutes||THUỐC": [
+      "1190220"
+    ],
+    "weak||CHẨN_ĐOÁN": [],
+    "40meq iv k||THUỐC": [
+      "2728724"
+    ],
+    "stent||THUỐC": [],
+    "điều trị bằng azithromycin||CHẨN_ĐOÁN": [],
+    "Cơn đau thắt ngực không ổn định cần can thiệp mạch vành||CHẨN_ĐOÁN": [
+      "I20.0"
+    ],
+    "Đã can thiệp chụp đường mật, đặt 3 stent đường mật lưu dài hạn||THUỐC": [],
+    "rung cuống nhĩ với đáp ứng thất nhanh||CHẨN_ĐOÁN": [],
+    "thiếu máu cơ tim cục bộ||CHẨN_ĐOÁN": [
+      "I21"
+    ],
+    "tăng huyết áp vô căn||CHẨN_ĐOÁN": [
+      "I10"
+    ],
+    "kéo dài đến sau||CHẨN_ĐOÁN": [],
+    "bệnh rễ thần kinh tuỷ sống ở ngón tay cái||CHẨN_ĐOÁN": [
+      "M47.2"
+    ],
+    "Suy giảm nhận thức||CHẨN_ĐOÁN": [
+      "F06.7"
+    ],
+    "bỏ lỡ||THUỐC": [],
+    "blốc nhĩ thất||CHẨN_ĐOÁN": [
+      "I48"
+    ],
+    "rối loạn cân bằng kiềm toan phối hợp||CHẨN_ĐOÁN": [
+      "D81"
+    ],
+    "thành bên||CHẨN_ĐOÁN": [
+      "J63.4"
+    ],
+    "não úng thuỷ khác từ thời kỳ sơ sinh||CHẨN_ĐOÁN": [
+      "G91.9"
+    ],
+    "azithromycin||THUỐC": [
+      "308460"
+    ],
+    "kháng sinh cho nhiễm trùng nhiễm trùng răng miệng gần đây||CHẨN_ĐOÁN": [],
+    "phù gai thị||CHẨN_ĐOÁN": [
+      "H35.1"
+    ],
+    "bị tai biến mạch máu não||CHẨN_ĐOÁN": [
+      "I67"
+    ],
+    "R BKpop-DP bypass bằng tĩnh mạch hiển||CHẨN_ĐOÁN": [
+      "I45.0"
+    ],
+    "viêm túi mật cấp tính không biến chứng||CHẨN_ĐOÁN": [
+      "K85.9"
+    ],
+    "Bệnh túi thừa ở cả ruột non||CHẨN_ĐOÁN": [],
+    "điều trị vancomycin trong||THUỐC": [
+      "313570"
+    ],
+    "không đặc hiệu chụp x-quang||CHẨN_ĐOÁN": [],
+    "tái phát u ác trực tràng||CHẨN_ĐOÁN": [
+      "F33.8"
+    ],
+    "tuyến thượng thận phải||CHẨN_ĐOÁN": [
+      "I45.0"
+    ],
+    "iv magnesium||THUỐC": [
+      "427457"
+    ],
+    "intravenous fluids||THUỐC": [
+      "2102435"
+    ],
+    "amoxicillin||THUỐC": [
+      "791939"
+    ],
+    "bệnh Graves||CHẨN_ĐOÁN": [],
+    "tylenol cho đau||THUỐC": [
+      "313782"
+    ],
+    "hạ huyết áp||CHẨN_ĐOÁN": [
+      "I95"
+    ],
+    "Bệnh mãn tính||CHẨN_ĐOÁN": [
+      "N18"
+    ],
+    "phản xạ kém||CHẨN_ĐOÁN": [
+      "T69"
+    ],
+    "Bác sĩ PCP||CHẨN_ĐOÁN": [
+      "I10"
+    ],
+    "nhiễm trùng||CHẨN_ĐOÁN": [
+      "A39"
+    ],
+    "đại tràng||CHẨN_ĐOÁN": [
+      "C18"
+    ],
+    "prednisone 40 mg||THUỐC": [
+      "198148"
+    ],
+    "tỉnh chậm||CHẨN_ĐOÁN": [],
+    "hen suyễn||CHẨN_ĐOÁN": [
+      "J45"
+    ],
+    "co giật||CHẨN_ĐOÁN": [
+      "G40.7"
+    ],
+    "suyễn||CHẨN_ĐOÁN": [
+      "J45"
+    ],
+    "hen||CHẨN_ĐOÁN": [
+      "L43"
+    ],
+    "thay thế bicarbonate||THUỐC": [
+      "428971"
+    ],
+    "Tiếp tục đau tại thời điểm xuất viện khỏi lần nhập viện trước||CHẨN_ĐOÁN": [
+      "G14"
+    ],
+    "Tiểu đường loại 1 đái tháo đường||CHẨN_ĐOÁN": [
+      "E10"
+    ],
+    "Nhiễm trùng đường tiết niệu||CHẨN_ĐOÁN": [
+      "O23"
+    ],
+    "tylenol||THUỐC": [
+      "430837"
+    ],
+    "được kiểm soát trung bình bằng percocet||CHẨN_ĐOÁN": [
+      "X00"
+    ],
+    "viêm túi mật||CHẨN_ĐOÁN": [
+      "B26"
+    ],
+    "viêm phế quản||CHẨN_ĐOÁN": [
+      "P23"
+    ],
+    "viêm bể thận||CHẨN_ĐOÁN": [
+      "N11.1"
+    ],
+    "ceftazidime trong||THUỐC": [
+      "1665021"
+    ],
+    "FNA của một nốt sần tuyến giáp phải có cấu trúc vi nang||CHẨN_ĐOÁN": [
+      "I51"
+    ],
+    "tâm thần phân liệt||CHẨN_ĐOÁN": [
+      "F21"
+    ],
+    "colace||THUỐC": [
+      "1115005"
+    ],
+    "ertapenem||THUỐC": [
+      "1734683"
+    ],
+    "sinh thiết dương tính với ung thư biểu mô tuyến||CHẨN_ĐOÁN": [
+      "M05"
+    ],
+    "ung thư biểu mô tuyến trên sinh thiết||CHẨN_ĐOÁN": [
+      "I51.2"
+    ],
+    "Bệnh động mạch vành phải nặng hơn với 60 RPL||CHẨN_ĐOÁN": [
+      "I45.0"
+    ],
+    "bệnh tim mạch do xơ vữa động mạch sau CABG||CHẨN_ĐOÁN": [
+      "T82.2"
+    ],
+    "ung thư biểu mô tuyến giật nhú||CHẨN_ĐOÁN": [
+      "I51.2"
+    ],
+    "acetaminophen 500mg||THUỐC": [
+      "430837"
+    ],
+    "Động mạch vành trái bình thường||CHẨN_ĐOÁN": [
+      "Q35"
+    ],
+    "DC cardioversion||THUỐC": [
+      "2289222"
+    ],
+    "ung thư biểu mô tế bào thận||CHẨN_ĐOÁN": [
+      "I12"
+    ],
+    "viêm phổi thuỳ||CHẨN_ĐOÁN": [
+      "P23"
+    ],
+    "áp lực tâm thu phổi ở||CHẨN_ĐOÁN": [
+      "I26"
+    ],
+    "áp lực tĩnh mạch bít||CHẨN_ĐOÁN": [
+      "I82"
+    ],
+    "Tăng huyết áp phổi||CHẨN_ĐOÁN": [
+      "I27.0"
+    ],
+    "- metoprolol succinate 100mg daily||THUỐC": [
+      "866412"
+    ],
+    "graft SVG bị tắc||CHẨN_ĐOÁN": [
+      "T83"
+    ],
+    "amiodarone||THUỐC": [
+      "835956"
+    ],
+    "áp lực nạp tăng||CHẨN_ĐOÁN": [
+      "E16.3"
+    ],
+    "bệnh động mạch vành sau can thiệp bắc cầu nối||CHẨN_ĐOÁN": [
+      "T82.2"
+    ],
+    "Tăng lipid máu||CHẨN_ĐOÁN": [],
+    "- atorvastatin 80mg daily||THUỐC": [
+      "617312"
+    ],
+    "graft lima||CHẨN_ĐOÁN": [
+      "T83"
+    ],
+    "40 mid RCA||CHẨN_ĐOÁN": [
+      "H71"
+    ],
+    "Suy tim||CHẨN_ĐOÁN": [
+      "I50"
+    ],
+    "nitroglycerin dạng bôi/dán lên da||THUỐC": [
+      "242946"
+    ],
+    "lovenox lúc 0100||THUỐC": [],
+    "- lisinopril 2.5mg daily||THUỐC": [
+      "311353"
+    ],
+    "Hội chứng mạch vành cấp||CHẨN_ĐOÁN": [
+      "I21"
+    ],
+    "không xác định||CHẨN_ĐOÁN": [],
+    "ativan||THUỐC": [
+      "197900"
+    ],
+    "bệnh động mạch vành||CHẨN_ĐOÁN": [
+      "I25.4"
+    ],
+    "clopidogrel||THUỐC": [
+      "749196"
+    ],
+    "CABG||THUỐC": [],
+    "ung thư phổi||CHẨN_ĐOÁN": [
+      "Q33"
+    ],
+    "ung thư vú||CHẨN_ĐOÁN": [
+      "N62"
+    ],
+    "bàn chân vẹo bẩm sinh||CHẨN_ĐOÁN": [
+      "M21.5"
+    ],
+    "gãy 3 xương sườn 9||CHẨN_ĐOÁN": [
+      "S62.6"
+    ],
+    "nhảy skateboard||THUỐC": [],
+    "10||CHẨN_ĐOÁN": [],
+    "11||CHẨN_ĐOÁN": [],
+    "Suy thận mạn giai đoạn V do đái tháo đường||CHẨN_ĐOÁN": [
+      "A71.1"
+    ],
+    "nitrates||THUỐC": [
+      "381056"
+    ],
+    "plavix||THUỐC": [
+      "749196"
+    ],
+    "nhập viện tại bệnh viện tuyến dưới||CHẨN_ĐOÁN": [],
+    "Sinh thiết tuyến tiền liệt||THUỐC": [
+      "1311340"
+    ],
+    "Dùng lợi tiểu||THUỐC": [],
+    "Ung thư biểu mô tế bào vảy xâm nhập của dương vậtbiệt hóa kém||CHẨN_ĐOÁN": [
+      "Q54.1"
+    ],
+    "sau cắt bao quy đầu với bờ diện cắt dương tính||CHẨN_ĐOÁN": [
+      "G14"
+    ],
+    "Ngưng thở khi ngủ do tắc nghẽn||CHẨN_ĐOÁN": [
+      "N13"
+    ],
+    "bệnh mạch máu ngoại biên||CHẨN_ĐOÁN": [
+      "I73"
+    ],
+    "thở không xâm nhập BiPAP||CHẨN_ĐOÁN": [
+      "S84.0"
+    ],
+    "Đái tháo đường type II||CHẨN_ĐOÁN": [
+      "E11"
+    ],
+    "giảm chức năng tâm thu thất trái nghiêm trọng||CHẨN_ĐOÁN": [
+      "J01"
+    ],
+    "bệnh ba thân động mạch vành nghiêm trọng||CHẨN_ĐOÁN": [
+      "Q97.1"
+    ],
+    "Chụp động mạch vành can thiệp||THUỐC": [],
+    "bệnh lý thần kinh ngoại biên||CHẨN_ĐOÁN": [
+      "Y75"
+    ],
+    "rối loạn chức năng thất trái||CHẨN_ĐOÁN": [
+      "I49"
+    ],
+    "khối u trực tràng với hình ảnh của một u ác trực tràng đáng kể||CHẨN_ĐOÁN": [],
+    "Bệnh động mạch vành mạn tính có thiếu máu cơ tim||CHẨN_ĐOÁN": [
+      "I25.4"
+    ],
+    "hẹp 60% đoạn gần động mạch liên thất trước trái||CHẨN_ĐOÁN": [
+      "I66.1"
+    ],
+    "được cho là do dị ứng theo mùa||CHẨN_ĐOÁN": [
+      "O33"
+    ],
+    "không liên quan đến gắng sức||CHẨN_ĐOÁN": [
+      "P07"
+    ],
+    "dị ứng phấn hoa||CHẨN_ĐOÁN": [
+      "J30"
+    ],
+    "đến rồi đi||CHẨN_ĐOÁN": [
+      "A42"
+    ],
+    "thiếu máu||CHẨN_ĐOÁN": [
+      "D64"
+    ],
+    "đánh giá chuyên khoa huyết học - ung bướu||CHẨN_ĐOÁN": [],
+    "hẹp ống sống||CHẨN_ĐOÁN": [
+      "M99.2"
+    ],
+    "Giả gout||CHẨN_ĐOÁN": [
+      "M10"
+    ],
+    "ảo giác||CHẨN_ĐOÁN": [
+      "R44.0"
+    ],
+    "Lú lẫn||CHẨN_ĐOÁN": [
+      "F01"
+    ],
+    "nhiễm Clostridioides difficile||CHẨN_ĐOÁN": [],
+    "cố định ống dẫn bằng băng dính||THUỐC": [],
+    "PICC được chuyển sang LUE||THUỐC": [
+      "2667257"
+    ],
+    "octreotide||THUỐC": [
+      "2380611"
+    ],
+    "flagyl||THUỐC": [
+      "2702348"
+    ],
+    "rối loạn chức năng tâm thất phải||CHẨN_ĐOÁN": [
+      "Q22.6"
+    ],
+    "coumadin 3.0 mg /ngày||THUỐC": [
+      "855318"
+    ],
+    "Suy thận mạn giai V||CHẨN_ĐOÁN": [
+      "N18"
+    ],
+    "ghép thận thất bại||CHẨN_ĐOÁN": [
+      "N17"
+    ],
+    "ghép thận thất bại||THUỐC": [
+      "310132"
+    ],
+    "Viêm nội tâm mạc||CHẨN_ĐOÁN": [],
+    "Nhiễm trùng đường tiết niệu kháng thuốc||CHẨN_ĐOÁN": [
+      "Y40"
+    ],
+    "đại tràng giãn||CHẨN_ĐOÁN": [],
+    "Bệnh mạn tính||CHẨN_ĐOÁN": [
+      "N18"
+    ],
+    "ung thư di căn theo đường bạch huyết ở hai phổi||CHẨN_ĐOÁN": [
+      "I26"
+    ],
+    "tràn dịch màng phổi trái tái phát||CHẨN_ĐOÁN": [
+      "F33.8"
+    ],
+    "Ung thư vú di căn||CHẨN_ĐOÁN": [
+      "N62"
+    ],
+    "talc||THUỐC": [
+      "104023"
+    ],
+    "Ung thư vú di căn ER+/HER2−||CHẨN_ĐOÁN": [
+      "N62"
+    ],
+    "Các bệnh mãn tính||CHẨN_ĐOÁN": [
+      "D63"
+    ],
+    "morphineoral||THUỐC": [
+      "895014"
+    ],
+    "fulvestrant||THUỐC": [
+      "727762"
+    ],
+    "alevenhưng||THUỐC": [],
+    "compazine||THUỐC": [
+      "991039"
+    ],
+    "lorazepam||THUỐC": [
+      "197900"
+    ],
+    "taxol||THUỐC": [
+      "583214"
+    ],
+    "chỉ số marker viêm của anh ấy đã có xu hướng tăng||CHẨN_ĐOÁN": [
+      "G61"
+    ],
+    "điều trị bằng kháng sinh  vancozosynbactrim||CHẨN_ĐOÁN": [],
+    "nhiễm khuẩn đường tiết niệu tái phát||CHẨN_ĐOÁN": [
+      "F33"
+    ],
+    "Điều trị: \n- Truyền dịch : 4000 ml NS 0.9||THUỐC": [
+      "1658239"
+    ],
+    "loét tì đè giai đoạn IV mãn tính||CHẨN_ĐOÁN": [
+      "A71.1"
+    ],
+    "Vancomycin truyền tĩnh mạch||CHẨN_ĐOÁN": [
+      "U83.0"
+    ],
+    "viêm tủy xương mãn tính||CHẨN_ĐOÁN": [
+      "M86.3"
+    ],
+    "bàng quang thần kinh||CHẨN_ĐOÁN": [
+      "K59.2"
+    ],
+    "đặt lưu sonde tiểu||THUỐC": [],
+    "Tim nhịp nhanh đều||CHẨN_ĐOÁN": [
+      "I47"
+    ],
+    "Kháng sinh Cefepim||CHẨN_ĐOÁN": [],
+    "nhiễm trùng huyết||CHẨN_ĐOÁN": [
+      "A40"
+    ],
+    "nước tiểu có cặn||CHẨN_ĐOÁN": [
+      "R30.0"
+    ],
+    "viêm tuỷ xương||CHẨN_ĐOÁN": [
+      "M86"
+    ],
+    "Hạ huyết áp||CHẨN_ĐOÁN": [
+      "I10"
+    ],
+    "đo cvp là 6||CHẨN_ĐOÁN": [],
+    "vancozosyn||THUỐC": [
+      "313570"
+    ],
+    "Mạch nhanh||CHẨN_ĐOÁN": [
+      "I47"
+    ],
+    "zosyn||THUỐC": [
+      "198231"
+    ],
+    "biến chứng liệt hai chi dưới||CHẨN_ĐOÁN": [
+      "G82"
+    ],
+    "viêm tủy xương||CHẨN_ĐOÁN": [
+      "M86"
+    ],
+    "đa u tuỷ xương||CHẨN_ĐOÁN": [
+      "C90.0"
+    ],
+    "ngưng thở khi ngủ do tắc nghẽn||CHẨN_ĐOÁN": [
+      "G47"
+    ],
+    "ho đái tháo đường||CHẨN_ĐOÁN": [
+      "E12"
+    ],
+    "mucinex d||THUỐC": [
+      "310621"
+    ],
+    "nhồi máu cũ nhỏ ở vỏ não đỉnh trái||CHẨN_ĐOÁN": [
+      "I25.2"
+    ],
+    "Natriclori 0.9 %  tĩnh mạch||THUỐC": [],
+    "Laxis 20mg tiêm tĩnh mạch||THUỐC": [],
+    "U ác của đại tràng||CHẨN_ĐOÁN": [
+      "C18"
+    ],
+    "thoát vị cạnh thực quản khá lớn||CHẨN_ĐOÁN": [
+      "R59"
+    ],
+    "trào ngược||CHẨN_ĐOÁN": [
+      "K21"
+    ],
+    "thoái hóa nghiêm trọng của khớp bánh chè đùi phải||CHẨN_ĐOÁN": [
+      "M50.3"
+    ],
+    "Rối loạn lưỡng cực||CHẨN_ĐOÁN": [
+      "F31"
+    ],
+    "rối loạn lo âu||CHẨN_ĐOÁN": [
+      "F40"
+    ],
+    "nhiễm trùng chi dưới bên phải do Enterococcus kháng vancomycin||CHẨN_ĐOÁN": [],
+    "ngưng thở khi ngủ||CHẨN_ĐOÁN": [
+      "G47"
+    ],
+    "trầm cảm||CHẨN_ĐOÁN": [
+      "F20.4"
+    ],
+    "tử vong||CHẨN_ĐOÁN": [
+      "R98"
+    ],
+    "cắt cụt chân phải bên dưới gối||THUỐC": [],
+    "thuyên tắc phổi hai bên||CHẨN_ĐOÁN": [
+      "I26"
+    ],
+    "kháng sinh tĩnh mạch||THUỐC": [
+      "2102435"
+    ],
+    "sinh thiết chỉ cho thấy một u tuyến||CHẨN_ĐOÁN": [
+      "E04.1"
+    ],
+    "siêu âm hôm nay||THUỐC": [],
+    "không biệt định nghiêm trọng||CHẨN_ĐOÁN": [],
+    "Kháng sinh cho nhiễm khuẩn đường tiết niệu||CHẨN_ĐOÁN": [
+      "O23"
+    ],
+    "một số khó chịu khi đi tiểu||CHẨN_ĐOÁN": [
+      "Q99"
+    ],
+    "iv morphine and toradol||THUỐC": [
+      "1739761"
+    ],
+    "lan vào sườn trái||CHẨN_ĐOÁN": [
+      "M35"
+    ],
+    "khí hư bất thường||CHẨN_ĐOÁN": [
+      "N93"
+    ],
+    "thay đổi cân nặng||CHẨN_ĐOÁN": [
+      "X52"
+    ],
+    "Lo ngại về áp xe||CHẨN_ĐOÁN": [],
+    "lan tỏa ra lưng||CHẨN_ĐOÁN": [
+      "M40.3"
+    ],
+    "máu trong phân||CHẨN_ĐOÁN": [],
+    "đau liên tục||CHẨN_ĐOÁN": [
+      "R10"
+    ],
+    "nước tiểu||CHẨN_ĐOÁN": [],
+    "đại tiện||CHẨN_ĐOÁN": [],
+    "cipro||THUỐC": [
+      "199370"
+    ],
+    "CPSOB||CHẨN_ĐOÁN": [
+      "N73.4"
+    ],
+    "đau||CHẨN_ĐOÁN": [
+      "R10"
+    ],
+    "LLQ||CHẨN_ĐOÁN": [
+      "C50.3"
+    ],
+    "NV||CHẨN_ĐOÁN": [
+      "R11"
+    ],
+    "VB||CHẨN_ĐOÁN": [
+      "R11"
+    ],
+    "U lympho không hodgkin tế bàoB lớn lan toả||CHẨN_ĐOÁN": [
+      "C83.3"
+    ],
+    "Tăng áp động mạch phổi mức độ trung bình||CHẨN_ĐOÁN": [
+      "I27.0"
+    ],
+    "viêm thần kinh ngoại biên||CHẨN_ĐOÁN": [
+      "G90.0"
+    ],
+    "Đái tháo đường típ 1||CHẨN_ĐOÁN": [
+      "E10"
+    ],
+    "Viêm gan virus C||CHẨN_ĐOÁN": [
+      "B15"
+    ],
+    "methadonekéo dài||THUỐC": [
+      "1000990"
+    ],
+    "đau đớn khi đi tiểu||CHẨN_ĐOÁN": [
+      "R30.0"
+    ],
+    "Đau tiến triển||CHẨN_ĐOÁN": [
+      "N01"
+    ],
+    "biệt định nghiêm trọng||CHẨN_ĐOÁN": [],
+    "gây đụng dập một vùng nhu mô phổi nhỏ tại vị trí gãy||CHẨN_ĐOÁN": [
+      "I26"
+    ],
+    "xương sườn thứ 10 bị gãy vụn||CHẨN_ĐOÁN": [
+      "S22.3"
+    ]
+  },
+  "tty_cache": {}
+}

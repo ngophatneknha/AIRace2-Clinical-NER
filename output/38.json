@@ -1,0 +1,172 @@
+[
+  {
+    "text": "Đái tháo đường típ 2",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      48,
+      68
+    ],
+    "candidates": [
+      "E11"
+    ]
+  },
+  {
+    "text": "Suy tim dãn tâm thu giữ nguyên trương lực",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      125,
+      166
+    ],
+    "candidates": [
+      "T86.2"
+    ]
+  },
+  {
+    "text": "nuốt vướng",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      387,
+      397
+    ]
+  },
+  {
+    "text": "buồn nôn",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      404,
+      412
+    ]
+  },
+  {
+    "text": "Tăng tăng cân 3 pound trong",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      419,
+      446
+    ]
+  },
+  {
+    "text": "đồ uống lạnh",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      564,
+      576
+    ]
+  },
+  {
+    "text": "Tự đo từ temperate đến tmax",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      701,
+      728
+    ]
+  },
+  {
+    "text": "102 sốt tại nh",
+    "type": "KẾT_QUẢ_XÉT_NGHIỆM",
+    "position": [
+      729,
+      743
+    ]
+  },
+  {
+    "text": "Cháu gái xét nghiệm tuổi gần đây bị bệnh",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      814,
+      854
+    ]
+  },
+  {
+    "text": "theo đau họng",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      859,
+      872
+    ]
+  },
+  {
+    "text": "đau họng",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      864,
+      872
+    ]
+  },
+  {
+    "text": "viêm",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isNegated",
+      "isHistorical"
+    ],
+    "position": [
+      915,
+      919
+    ],
+    "candidates": [
+      "H30"
+    ]
+  },
+  {
+    "text": "glucose",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      994,
+      1001
+    ]
+  },
+  {
+    "text": "glucose",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      1012,
+      1019
+    ]
+  },
+  {
+    "text": "cải thiện thành 367",
+    "type": "KẾT_QUẢ_XÉT_NGHIỆM",
+    "position": [
+      1020,
+      1039
+    ]
+  },
+  {
+    "text": "bun",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      1046,
+      1049
+    ]
+  },
+  {
+    "text": "cr",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      1064,
+      1066
+    ]
+  },
+  {
+    "text": "ag",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      1090,
+      1092
+    ]
+  }
+]

@@ -1,0 +1,249 @@
+[
+  {
+    "text": "Tăng huyết áp",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      39,
+      52
+    ],
+    "candidates": [
+      "I10"
+    ]
+  },
+  {
+    "text": "Đái tháo đường",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      54,
+      68
+    ],
+    "candidates": [
+      "E12"
+    ]
+  },
+  {
+    "text": "Bệnh thận mạn tính",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      176,
+      194
+    ],
+    "candidates": [
+      "N18"
+    ]
+  },
+  {
+    "text": "Torsemide",
+    "type": "THUỐC",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      224,
+      233
+    ],
+    "candidates": [
+      "198369"
+    ]
+  },
+  {
+    "text": "Insulin glargine",
+    "type": "THUỐC",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      274,
+      290
+    ],
+    "candidates": [
+      "311041"
+    ]
+  },
+  {
+    "text": "Isosorbide",
+    "type": "THUỐC",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      349,
+      359
+    ],
+    "candidates": [
+      "381056"
+    ]
+  },
+  {
+    "text": "Rosuvastatin",
+    "type": "THUỐC",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      405,
+      417
+    ],
+    "candidates": [
+      "2167557"
+    ]
+  },
+  {
+    "text": "Carvedilol",
+    "type": "THUỐC",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      473,
+      483
+    ],
+    "candidates": [
+      "200032"
+    ]
+  },
+  {
+    "text": "tăng kali máu",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      590,
+      603
+    ]
+  },
+  {
+    "text": "kali",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      595,
+      599
+    ]
+  },
+  {
+    "text": "Creatinine tăng",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      607,
+      622
+    ]
+  },
+  {
+    "text": "Creatinine",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      607,
+      617
+    ]
+  },
+  {
+    "text": "ngã gần đây",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      965,
+      976
+    ]
+  },
+  {
+    "text": "xe đẩy hàng làm dụng cụ hỗ trợ đi lại",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      984,
+      1021
+    ]
+  },
+  {
+    "text": "mẫu không tan máu",
+    "type": "KẾT_QUẢ_XÉT_NGHIỆM",
+    "position": [
+      1217,
+      1234
+    ]
+  },
+  {
+    "text": "ure",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      1399,
+      1402
+    ]
+  },
+  {
+    "text": "hemoglobin",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      1431,
+      1441
+    ]
+  },
+  {
+    "text": "hba1c 6.5",
+    "type": "KẾT_QUẢ_XÉT_NGHIỆM",
+    "position": [
+      1448,
+      1457
+    ]
+  },
+  {
+    "text": "bnp",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      1460,
+      1463
+    ]
+  },
+  {
+    "text": "cúm âm tính",
+    "type": "KẾT_QUẢ_XÉT_NGHIỆM",
+    "position": [
+      1512,
+      1523
+    ]
+  },
+  {
+    "text": "Tăng gánh nhẹ tuần hoàn phổi",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1571,
+      1599
+    ]
+  },
+  {
+    "text": "tràn dịch màng phổi hai bên nhẹ",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1601,
+      1632
+    ]
+  },
+  {
+    "text": "tim to",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1634,
+      1640
+    ]
+  },
+  {
+    "text": "kali",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      1709,
+      1713
+    ]
+  }
+]

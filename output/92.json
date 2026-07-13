@@ -1,0 +1,76 @@
+[
+  {
+    "text": "Nhiễm trùng đường tiết niệu kháng thuốc",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      45,
+      84
+    ],
+    "candidates": [
+      "Y40"
+    ]
+  },
+  {
+    "text": "bạch cầu",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      248,
+      256
+    ]
+  },
+  {
+    "text": "chụp CT",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      295,
+      302
+    ]
+  },
+  {
+    "text": "chưa phát hiện bất thường trên phim chụp",
+    "type": "KẾT_QUẢ_XÉT_NGHIỆM",
+    "position": [
+      317,
+      357
+    ]
+  },
+  {
+    "text": "vào Khoa Cấp cứu",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      384,
+      400
+    ]
+  },
+  {
+    "text": "lơ mơ",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      415,
+      420
+    ]
+  },
+  {
+    "text": "tăng",
+    "type": "KẾT_QUẢ_XÉT_NGHIỆM",
+    "position": [
+      481,
+      485
+    ]
+  },
+  {
+    "text": "đại tràng giãn",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [],
+    "position": [
+      598,
+      612
+    ],
+    "candidates": []
+  }
+]

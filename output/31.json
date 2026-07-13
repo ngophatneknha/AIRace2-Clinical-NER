@@ -1,0 +1,45 @@
+[
+  {
+    "text": "cơn co tử cung",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      101,
+      115
+    ]
+  },
+  {
+    "text": "thai máy tốt",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [],
+    "position": [
+      118,
+      130
+    ],
+    "candidates": [
+      "R94.6"
+    ]
+  },
+  {
+    "text": "ra huyết âm đạo",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [
+      "isNegated"
+    ],
+    "position": [
+      146,
+      161
+    ]
+  },
+  {
+    "text": "vỡ ối/rỉ ối",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [
+      "isNegated"
+    ],
+    "position": [
+      175,
+      186
+    ]
+  }
+]

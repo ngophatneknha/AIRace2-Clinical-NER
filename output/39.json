@@ -1,0 +1,110 @@
+[
+  {
+    "text": "đau bụng dữ dội",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      37,
+      52
+    ]
+  },
+  {
+    "text": "chướng bụng",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      136,
+      147
+    ]
+  },
+  {
+    "text": "mất ăn ngon",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      160,
+      171
+    ]
+  },
+  {
+    "text": "ớn lạnh",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      315,
+      322
+    ]
+  },
+  {
+    "text": "sốt",
+    "type": "THUỐC",
+    "assertions": [],
+    "position": [
+      412,
+      415
+    ],
+    "candidates": [
+      "1292826"
+    ]
+  },
+  {
+    "text": "nhịp tim nhanh",
+    "type": "THUỐC",
+    "assertions": [],
+    "position": [
+      418,
+      432
+    ],
+    "candidates": [
+      "197609"
+    ]
+  },
+  {
+    "text": "suy thận cấp",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [],
+    "position": [
+      476,
+      488
+    ],
+    "candidates": [
+      "S37.0"
+    ]
+  },
+  {
+    "text": "bất thường điện giải",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [],
+    "position": [
+      491,
+      511
+    ],
+    "candidates": [
+      "P74"
+    ]
+  },
+  {
+    "text": "viêm túi mật thủng cấp tính",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [],
+    "position": [
+      578,
+      605
+    ],
+    "candidates": [
+      "I67.1"
+    ]
+  },
+  {
+    "text": "viêm",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [],
+    "position": [
+      578,
+      582
+    ],
+    "candidates": [
+      "H30"
+    ]
+  }
+]

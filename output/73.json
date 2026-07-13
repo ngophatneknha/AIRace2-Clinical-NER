@@ -1,0 +1,179 @@
+[
+  {
+    "text": "Nhồi máu cơ tim",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      101,
+      116
+    ]
+  },
+  {
+    "text": "Hội chứng mạch vành cấp",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      137,
+      160
+    ],
+    "candidates": [
+      "I21"
+    ]
+  },
+  {
+    "text": "tăng huyết áp vô căn",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      193,
+      213
+    ],
+    "candidates": [
+      "I10"
+    ]
+  },
+  {
+    "text": "tăng lipid máu",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      250,
+      264
+    ],
+    "candidates": []
+  },
+  {
+    "text": "Đái tháo đường type 2",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      320,
+      341
+    ],
+    "candidates": [
+      "E11"
+    ]
+  },
+  {
+    "text": "bệnh phổi tắc nghẽn mạn tính",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      371,
+      399
+    ],
+    "candidates": [
+      "J44"
+    ]
+  },
+  {
+    "text": "không xác định",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      401,
+      415
+    ],
+    "candidates": []
+  },
+  {
+    "text": "bệnh tim mạch do xơ vữa động mạch",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      469,
+      502
+    ],
+    "candidates": [
+      "I25.1"
+    ]
+  },
+  {
+    "text": "clopidogrel",
+    "type": "THUỐC",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      787,
+      798
+    ],
+    "candidates": [
+      "749196"
+    ]
+  },
+  {
+    "text": "- metoprolol succinate 100mg daily",
+    "type": "THUỐC",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      858,
+      892
+    ],
+    "candidates": [
+      "866412"
+    ]
+  },
+  {
+    "text": "- atorvastatin 80mg daily",
+    "type": "THUỐC",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      944,
+      969
+    ],
+    "candidates": [
+      "617312"
+    ]
+  },
+  {
+    "text": "- lisinopril 2.5mg daily",
+    "type": "THUỐC",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      984,
+      1008
+    ],
+    "candidates": [
+      "311353"
+    ]
+  },
+  {
+    "text": "đau ngực",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1103,
+      1111
+    ]
+  },
+  {
+    "text": "đau ngực",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1315,
+      1323
+    ]
+  }
+]

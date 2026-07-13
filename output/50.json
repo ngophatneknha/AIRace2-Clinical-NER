@@ -1,0 +1,246 @@
+[
+  {
+    "text": "hen suyễn",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      84,
+      93
+    ],
+    "candidates": [
+      "J45"
+    ]
+  },
+  {
+    "text": "hen",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      84,
+      87
+    ],
+    "candidates": [
+      "L43"
+    ]
+  },
+  {
+    "text": "suyễn",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      88,
+      93
+    ],
+    "candidates": [
+      "J45"
+    ]
+  },
+  {
+    "text": "khó thở",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      246,
+      253
+    ]
+  },
+  {
+    "text": "ho",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      350,
+      352
+    ]
+  },
+  {
+    "text": "amoxicillin",
+    "type": "THUỐC",
+    "assertions": [],
+    "position": [
+      771,
+      782
+    ],
+    "candidates": [
+      "791939"
+    ]
+  },
+  {
+    "text": "tiêu chảy",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [
+      "isNegated"
+    ],
+    "position": [
+      845,
+      854
+    ]
+  },
+  {
+    "text": "azithromycin",
+    "type": "THUỐC",
+    "assertions": [],
+    "position": [
+      884,
+      896
+    ],
+    "candidates": [
+      "308460"
+    ]
+  },
+  {
+    "text": "prednisone 40 mg",
+    "type": "THUỐC",
+    "assertions": [],
+    "position": [
+      915,
+      931
+    ],
+    "candidates": [
+      "198148"
+    ]
+  },
+  {
+    "text": "tiếng rít về đêm",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1179,
+      1195
+    ]
+  },
+  {
+    "text": "mất ngủ",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1197,
+      1204
+    ]
+  },
+  {
+    "text": "Khó thở",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1251,
+      1258
+    ]
+  },
+  {
+    "text": "Ho nhẹ",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1303,
+      1309
+    ]
+  },
+  {
+    "text": "Đau đầu dữ dội",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1311,
+      1325
+    ]
+  },
+  {
+    "text": "Đau hạ vị",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1327,
+      1336
+    ]
+  },
+  {
+    "text": "điều trị bằng azithromycin",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      1525,
+      1551
+    ],
+    "candidates": []
+  },
+  {
+    "text": "Khò khè nhiều",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1688,
+      1701
+    ]
+  },
+  {
+    "text": "chụp x-quang ngực",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      1799,
+      1816
+    ]
+  },
+  {
+    "text": "không cho thấy bằng chứng của viêm phổi",
+    "type": "KẾT_QUẢ_XÉT_NGHIỆM",
+    "position": [
+      1817,
+      1856
+    ]
+  },
+  {
+    "text": "viêm",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isNegated"
+    ],
+    "position": [
+      1847,
+      1851
+    ],
+    "candidates": [
+      "H30"
+    ]
+  },
+  {
+    "text": "các đám mờ",
+    "type": "KẾT_QUẢ_XÉT_NGHIỆM",
+    "position": [
+      1862,
+      1872
+    ]
+  },
+  {
+    "text": "combivent nebs x3 every 20 minutes",
+    "type": "THUỐC",
+    "assertions": [],
+    "position": [
+      1910,
+      1944
+    ],
+    "candidates": [
+      "1190220"
+    ]
+  },
+  {
+    "text": "iv magnesium",
+    "type": "THUỐC",
+    "assertions": [],
+    "position": [
+      1951,
+      1963
+    ],
+    "candidates": [
+      "427457"
+    ]
+  }
+]

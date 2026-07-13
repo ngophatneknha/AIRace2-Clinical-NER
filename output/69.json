@@ -1,0 +1,107 @@
+[
+  {
+    "text": "ung thư biểu mô tế bào thận",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      87,
+      114
+    ],
+    "candidates": [
+      "I12"
+    ]
+  },
+  {
+    "text": "thiếu máu",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      247,
+      256
+    ]
+  },
+  {
+    "text": "phân có guaiac dương tính",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      260,
+      285
+    ]
+  },
+  {
+    "text": "mệt mỏi",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      322,
+      329
+    ]
+  },
+  {
+    "text": "sinh thiết dương tính với ung thư biểu mô tuyến",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      491,
+      538
+    ],
+    "candidates": [
+      "M05"
+    ]
+  },
+  {
+    "text": "chụp cắt lớp vi tính",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      639,
+      659
+    ]
+  },
+  {
+    "text": "ổ bụng năm ngoái",
+    "type": "KẾT_QUẢ_XÉT_NGHIỆM",
+    "position": [
+      660,
+      676
+    ]
+  },
+  {
+    "text": "dấu hiệu bệnh lan rộng",
+    "type": "KẾT_QUẢ_XÉT_NGHIỆM",
+    "position": [
+      695,
+      717
+    ]
+  },
+  {
+    "text": "ung thư biểu mô tuyến trên sinh thiết",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [],
+    "position": [
+      849,
+      886
+    ],
+    "candidates": [
+      "I51.2"
+    ]
+  },
+  {
+    "text": "ung thư biểu mô tuyến giật nhú",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      953,
+      983
+    ],
+    "candidates": [
+      "I51.2"
+    ]
+  }
+]

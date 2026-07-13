@@ -1,0 +1,106 @@
+[
+  {
+    "text": "Đờm",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      107,
+      110
+    ]
+  },
+  {
+    "text": "ho",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      113,
+      115
+    ]
+  },
+  {
+    "text": "đau bụng quặn",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      126,
+      139
+    ]
+  },
+  {
+    "text": "tiêu chảy",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      142,
+      151
+    ]
+  },
+  {
+    "text": "đi ngoài ra máu",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      162,
+      177
+    ]
+  },
+  {
+    "text": "tăng cân nhiều",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [
+      "isNegated"
+    ],
+    "position": [
+      186,
+      200
+    ]
+  },
+  {
+    "text": "cea",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      247,
+      250
+    ]
+  },
+  {
+    "text": "tăng nhẹ lên",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      279,
+      291
+    ]
+  },
+  {
+    "text": "siêu âm hôm nay",
+    "type": "THUỐC",
+    "assertions": [],
+    "position": [
+      402,
+      417
+    ],
+    "candidates": []
+  },
+  {
+    "text": "khối u trực tràng với hình ảnh của một u ác trực tràng đáng kể",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [],
+    "position": [
+      625,
+      687
+    ],
+    "candidates": []
+  },
+  {
+    "text": "sinh thiết chỉ cho thấy một u tuyến",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [],
+    "position": [
+      690,
+      725
+    ],
+    "candidates": [
+      "E04.1"
+    ]
+  }
+]

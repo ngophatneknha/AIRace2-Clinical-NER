@@ -1,0 +1,207 @@
+[
+  {
+    "text": "Bệnh thận đa nang",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      41,
+      58
+    ],
+    "candidates": [
+      "Q61.3"
+    ]
+  },
+  {
+    "text": "azathioprine",
+    "type": "THUỐC",
+    "assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      208,
+      220
+    ],
+    "candidates": [
+      "153129"
+    ]
+  },
+  {
+    "text": "creatinine",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      457,
+      467
+    ]
+  },
+  {
+    "text": "cellcept",
+    "type": "THUỐC",
+    "assert assertions": [
+      "isHistorical"
+    ],
+    "position": [
+      653,
+      661
+    ],
+    "assertions": [],
+    "candidates": [
+      "328160"
+    ]
+  },
+  {
+    "text": "uống kém",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      665,
+      673
+    ]
+  },
+  {
+    "text": "ban đầu được cho là do nguyên nhân prerenal",
+    "type": "KẾT_QUẢ_XÉT_NGHIỆM",
+    "position": [
+      703,
+      746
+    ]
+  },
+  {
+    "text": "dương tính với virus bk",
+    "type": "KẾT_QUẢ_XÉT_NGHIỆM",
+    "position": [
+      801,
+      824
+    ]
+  },
+  {
+    "text": "inin tăng được cho là do bệnh lý BK",
+    "type": "KẾT_QUẢ_XÉT_NGHIỆM",
+    "position": [
+      844,
+      879
+    ]
+  },
+  {
+    "text": "prograf",
+    "type": "THUỐC",
+    "assertions": [],
+    "position": [
+      893,
+      900
+    ],
+    "candidates": []
+  },
+  {
+    "text": "creatinine tiếp tục tăng",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      953,
+      977
+    ]
+  },
+  {
+    "text": "siêu âm",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      1024,
+      1031
+    ]
+  },
+  {
+    "text": "thận cho thấy chỉ số kháng trở bình thường",
+    "type": "KẾT_QUẢ_XÉT_NGHIỆM",
+    "position": [
+      1032,
+      1074
+    ]
+  },
+  {
+    "text": "bằng chứng đào thải kháng thể hữu hình cấp tính",
+    "type": "KẾT_QUẢ_XÉT_NGHIỆM",
+    "position": [
+      1118,
+      1165
+    ]
+  },
+  {
+    "text": "5.1 hôm nay",
+    "type": "KẾT_QUẢ_XÉT_NGHIỆM",
+    "position": [
+      1193,
+      1204
+    ]
+  },
+  {
+    "text": "k là 5.8 hôm nay",
+    "type": "KẾT_QUẢ_XÉT_NGHIỆM",
+    "position": [
+      1218,
+      1234
+    ]
+  },
+  {
+    "text": "Suy thận ngày càng nặng",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1271,
+      1294
+    ]
+  },
+  {
+    "text": "tiêu chảy đáng kể khi dùng cellcept",
+    "type": "TRIỆU_CHỨNG",
+    "assertions": [],
+    "position": [
+      1358,
+      1393
+    ]
+  },
+  {
+    "text": "creatinine",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      1736,
+      1746
+    ]
+  },
+  {
+    "text": "k 5.8",
+    "type": "KẾT_QUẢ_XÉT_NGHIỆM",
+    "position": [
+      1752,
+      1757
+    ]
+  },
+  {
+    "text": "creatinine",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      1936,
+      1946
+    ]
+  },
+  {
+    "text": "creat",
+    "type": "TÊN_XÉT_NGHIỆM",
+    "position": [
+      1936,
+      1941
+    ]
+  },
+  {
+    "text": "Lo ngại về đào thải",
+    "type": "CHẨN_ĐOÁN",
+    "assertions": [],
+    "position": [
+      2313,
+      2332
+    ],
+    "candidates": [
+      "E28"
+    ]
+  }
+]
