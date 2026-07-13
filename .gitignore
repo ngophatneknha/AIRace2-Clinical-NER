@@ -19,9 +19,9 @@ env/
 *.sln
 *.swp
 
-# Large datasets & Crawled Databases (RxNorm is too large for GitHub 100MB limit)
-RxNorm_Data/
-ICD10_Data/
+# Large datasets & Crawled Databases (Tracked via Git LFS)
+# RxNorm_Data/ and ICD10_Data/ are tracked
+
 
 # Model weights
 lora_weights/
