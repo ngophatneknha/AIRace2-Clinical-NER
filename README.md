@@ -1,7 +1,7 @@
 # Hệ thống Trích xuất Thực thể Lâm sàng tiếng Việt (Clinical NER)
 Dự án tham dự cuộc thi AIRace 2026.
 
-## 🚀 Tính năng nổi bật
+## Tính năng nổi bật
 1. **Pipeline Trích xuất Toàn diện**:
    - Trích xuất 5 loại thực thể y khoa: `CHẨN_ĐOÁN`, `THUỐC`, `TRIỆU_CHỨNG`, `TÊN_XÉT_NGHIỆM`, `KẾT_QUẢ_XÉT_NGHIỆM`.
    - Xác định chính xác ngữ cảnh lâm sàng (Assertions): `isNegated`, `isFamily`, `isHistorical`.
@@ -16,7 +16,7 @@ Dự án tham dự cuộc thi AIRace 2026.
 
 ---
 
-## 🛠️ Hướng dẫn Cài đặt & Chuẩn bị
+## Hướng dẫn Cài đặt & Chuẩn bị
 
 ### 1. Cài đặt Thư viện
 Đảm bảo bạn đã cài đặt các thư viện cần thiết:
@@ -39,7 +39,7 @@ ollama run qwen2.5:3b
 
 ---
 
-## 💻 Hướng dẫn Chạy Hệ thống
+## Hướng dẫn Chạy Hệ thống
 
 ### 1. Sinh Dữ liệu bổ sung (Synthetic Data)
 Để sinh thêm dữ liệu lâm sàng phục vụ huấn luyện:
@@ -70,7 +70,7 @@ python local_evaluate.py
 
 ---
 
-## 📁 Cấu trúc Thư mục Dự án
+## Cấu trúc Thư mục Dự án
 - `process_all.py`: Code xử lý chính của pipeline.
 - `generate_synthetic_data.py`: Script sinh dữ liệu huấn luyện tự động.
 - `train_lora.py`: Script huấn luyện LoRA cho mô hình y tế.
